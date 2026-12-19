@@ -1,0 +1,37 @@
+/* ==========================================================================
+   Design Tokens — BM Officers Academy (Approved Demo 03 Palette & Metrics)
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --ink: #172720;
+  --paper: #f6f5ee;
+  --tint: #e0ebdf;
+  --title: #233f35;
+  --main: #233f35;
+  --onmain: #ffffff;
+  --muted: #495f52;
+  --line: #b9c8b9;
+  --accent: #44624f;
+  --gold: #b08a4a;
+  --gold-ink: #6e552c;
+  --focus: #0074b6;
+  --error: #a42610;
+  --error-ring: #b72917;
+
+  /* Typography */
+  --font-body: DM, Arial, sans-serif;
+  --head: Manrope;
+  --font-serif: Playfair, Georgia, serif;
+  --font-brand: Georgia, serif;
+
+  /* Geometry & Layout */
+  --r: 10px;
+  --button: 100px;
+  --max: 1220px;
+  --nav: 82px;
+  --space: clamp(3.8rem, 7vw, 7rem);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.8, 0.28, 1);
+}

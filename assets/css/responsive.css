@@ -1,0 +1,731 @@
+/* ==========================================================================
+   Responsive — Breakpoints from desktop down to 320px small mobile
+   ========================================================================== */
+
+@media (min-width: 761px) {
+  .rail {
+    overflow: clip;
+    overflow-clip-margin: 8px;
+  }
+}
+
+@media (min-width: 1051px) and (max-width: 1200px) {
+  .morph.is-open .cover {
+    inset: 1rem 1rem calc(100% - 98px) calc(100% - 92px);
+  }
+
+  .morph.is-open .card-text h3 {
+    font-size: 1.36rem;
+  }
+
+  .morph.is-open .card-text > p {
+    font-size: 0.9rem;
+  }
+
+  .morph.is-open .card-text {
+    padding: 1.23rem;
+  }
+}
+
+@media (max-width: 1160px) {
+  .headbar.wrap {
+    width: 93%;
+  }
+
+  nav {
+    gap: 1.2vw;
+    font-size: 0.89rem;
+  }
+
+  .head-apply {
+    padding-inline: 1.1rem;
+  }
+
+  .apply-grid {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 5%;
+  }
+}
+
+@media (max-width: 1050px) {
+  .opening {
+    height: 660px;
+  }
+
+  .tile-0,
+  .tile-3 {
+    width: 19%;
+    height: 22%;
+  }
+
+  .tile-1,
+  .tile-4 {
+    width: 22%;
+    height: 31%;
+    top: 33%;
+  }
+
+  .tile-2,
+  .tile-5 {
+    width: 19%;
+    height: 23%;
+    bottom: 10%;
+  }
+
+  .tile-2 {
+    left: 6%;
+  }
+
+  .tile-5 {
+    right: 6%;
+  }
+
+  .opening-copy .actions {
+    gap: 0.85rem;
+  }
+
+  .opening-copy .btn {
+    padding: 1rem 1.15rem;
+  }
+
+  .morph {
+    flex-basis: calc((100% - 22px) / 2);
+  }
+
+  .opening h1 {
+    font-size: 6.9vw;
+  }
+
+  .rail {
+    gap: 9px;
+  }
+
+  .road > div {
+    padding-inline: 0.35rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  :root {
+    --nav: 70px;
+  }
+
+  .wrap {
+    width: 90%;
+  }
+
+  .menu {
+    display: flex;
+    border: 0;
+    border-radius: 10px;
+  }
+
+  .head-apply {
+    margin-left: auto;
+  }
+
+  .headbar {
+    gap: 8px;
+  }
+
+  nav {
+    position: absolute;
+    inset: calc(100% + 5px) 0 auto;
+    display: none;
+    background: #ffffff;
+    box-shadow: 0 20px 36px #0e344724;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    padding: 1rem 1.5rem;
+    max-height: calc(100dvh - 155px);
+    overflow: auto;
+    font-size: 1rem;
+    overscroll-behavior: contain;
+  }
+
+  nav.open {
+    display: block;
+  }
+
+  nav > a {
+    border-bottom: 1px solid var(--line);
+    min-height: 48px;
+  }
+
+  .mobile-contacts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.5rem;
+    color: var(--accent);
+    padding-top: 0.7rem;
+  }
+
+  .questions,
+  .apply-grid {
+    gap: 2rem;
+    grid-template-columns: 1fr;
+  }
+
+  .contact-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.8rem;
+  }
+
+  .split {
+    gap: 4%;
+  }
+
+  .apply-grid {
+    max-width: 740px;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 850px) {
+  .opening h1 {
+    font-size: 6.6vw;
+  }
+
+  .opening-copy .actions {
+    gap: 0.7rem;
+  }
+
+  .opening-copy .btn {
+    padding-inline: 1rem;
+  }
+
+  .opening-copy .play {
+    gap: 0.45rem;
+  }
+
+  .tile-5 {
+    bottom: 11%;
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --nav: 65px;
+    --space: 3.6rem;
+  }
+
+  .headbar.wrap {
+    width: 92%;
+  }
+
+  .headbar {
+    gap: 0.3rem;
+  }
+
+  .brand {
+    font-size: 1.08rem;
+    gap: 6px;
+  }
+
+  .brand img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand span {
+    line-height: 1.1;
+  }
+
+  .headbar .brand b {
+    display: inline;
+  }
+
+  .head-apply {
+    font-size: 0.875rem;
+    padding: 0.72rem 0.9rem;
+    min-height: 44px;
+  }
+
+  .menu {
+    width: 44px;
+    height: 44px;
+    margin-right: 0;
+  }
+
+  .menu .ico {
+    width: 24px;
+    height: 24px;
+  }
+
+  .split {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .questions summary {
+    font-size: 1rem;
+  }
+
+  .actions {
+    margin-top: 1.45rem;
+    gap: 0.6rem;
+  }
+
+  .actions .btn {
+    padding: 0.85rem 1.15rem;
+    min-height: 49px;
+    font-size: 0.94rem;
+  }
+
+  .contact-box a {
+    font-size: 1rem;
+  }
+
+  .eyebrow {
+    font-size: 0.76rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .opening {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding: 1.6rem 0 2.5rem;
+  }
+
+  .rings {
+    height: 54%;
+    inset: 0 0 auto;
+    width: 118%;
+    left: -9%;
+  }
+
+  .rings svg:nth-child(4) {
+    left: 19%;
+    top: 6%;
+    width: 21px;
+  }
+
+  .rings svg:nth-child(6) {
+    right: 16%;
+    top: 9%;
+    width: 19px;
+  }
+
+  .rings svg:nth-child(5),
+  .rings svg:nth-child(7) {
+    display: none;
+  }
+
+  .orbit {
+    position: relative;
+    width: min(100%, 515px);
+    aspect-ratio: 2.15;
+    margin: 0.5rem 0 1.35rem;
+  }
+
+  .tile {
+    animation: none;
+    padding: 4px;
+  }
+
+  .tile-0,
+  .tile-3,
+  .tile-5 {
+    display: none;
+  }
+
+  .tile-1,
+  .tile-2,
+  .tile-4 {
+    height: 79%;
+    width: 36%;
+    top: 13%;
+    left: 3%;
+    --angle: -12deg;
+  }
+
+  .tile-4 {
+    height: 95%;
+    top: 0;
+    width: 40%;
+    left: 30%;
+    --angle: 2deg;
+    z-index: 2;
+  }
+
+  .tile-2 {
+    left: 60%;
+    --angle: 12deg;
+    z-index: 1;
+  }
+
+  .tile-2 img {
+    object-position: 50% 67%;
+  }
+
+  .tile:focus-visible {
+    z-index: 3;
+  }
+
+  .opening h1 {
+    font-size: min(12vw, 4.5rem);
+  }
+
+  .opening h1 em {
+    font-size: 1.57em;
+  }
+
+  .ornament {
+    font-size: 0.73rem;
+    gap: 12px;
+    margin-bottom: 1rem;
+  }
+
+  .opening-copy h1 + p {
+    max-width: min(88vw, 24rem);
+    font-size: 1rem;
+  }
+
+  .opening-copy .actions {
+    gap: 1.15rem;
+  }
+
+  .opening-copy .btn {
+    font-size: 0.92rem;
+  }
+
+  .scroll,
+  .motion {
+    display: none;
+  }
+
+  .editorial .photo {
+    aspect-ratio: 1.42;
+    border-radius: 47% 47% 5px 5px;
+  }
+
+  .editorial > span {
+    font-size: 15vw;
+  }
+
+  .section-title {
+    gap: 0.5rem;
+    align-items: end;
+  }
+
+  .section-title h2 {
+    font-size: clamp(1.95rem, 7.6vw, 2.65rem);
+  }
+
+  .section-title .controls {
+    flex-shrink: 0;
+  }
+
+  .shelf {
+    gap: 14px;
+  }
+
+  .morph {
+    flex-basis: min(91%, 380px);
+    height: 465px;
+  }
+
+  .card-text {
+    padding: 1.35rem;
+  }
+
+  .journey .eyebrow {
+    justify-content: flex-start;
+  }
+
+  .journey h2 {
+    text-align: left;
+  }
+
+  .road {
+    display: block;
+    margin-top: 2rem;
+  }
+
+  .road > div,
+  .road > div:nth-child(even) {
+    text-align: left;
+    margin: 0;
+    min-height: 95px;
+    padding: 0 0 1.65rem 80px;
+  }
+
+  .road > div:last-child {
+    padding-bottom: 0;
+    min-height: 0;
+  }
+
+  .road > svg {
+    display: none;
+  }
+
+  .road::before {
+    content: "";
+    position: absolute;
+    top: 16px;
+    bottom: 25px;
+    left: 29px;
+    border-left: 1px dashed #618669;
+  }
+
+  .road span {
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+
+  .road h3 {
+    font-size: 1.2rem;
+  }
+
+  .road p {
+    margin-top: 0.45rem;
+    font-size: 1rem;
+  }
+
+  .rail {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 10px;
+    scrollbar-width: none;
+    perspective: none;
+    padding: 4px;
+    margin: -4px;
+  }
+
+  .rail button,
+  .rail button[aria-pressed],
+  .rail button:has(~ [aria-pressed="true"]) {
+    flex: 0 0 92%;
+    height: auto;
+    aspect-ratio: 1.23;
+    transform: none;
+    scroll-snap-align: start;
+  }
+
+  .rail span,
+  .rail [aria-pressed="true"] span {
+    writing-mode: horizontal-tb;
+    left: 1.1rem;
+    transform: none;
+    bottom: 1.2rem;
+  }
+
+  .rail-info {
+    display: block;
+  }
+
+  .rail-info .actions {
+    margin-top: 1.4rem;
+  }
+
+  .apply-grid > div {
+    padding: 0;
+  }
+
+  .tiles {
+    height: 117px;
+  }
+
+  .tiles > div {
+    display: flex;
+    width: 106%;
+    height: 100%;
+    top: 0;
+    left: -3%;
+    animation: none;
+    gap: 7px;
+    transform: none;
+  }
+
+  .tiles > div > div {
+    position: static;
+    transform: none;
+    flex: 1;
+  }
+
+  .tiles > div > div:nth-child(n + 4) {
+    display: none;
+  }
+
+  .tiles > div > div:first-child {
+    transform: rotate(-7deg);
+  }
+
+  .tiles > div > div:nth-child(3) {
+    transform: rotate(7deg);
+  }
+
+  .ending {
+    padding-inline: 5%;
+  }
+
+  footer .wrap {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  footer .wrap > div {
+    gap: 0 1.1rem;
+  }
+
+  .view-foot {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .controls {
+    gap: 7px;
+  }
+
+  input,
+  textarea,
+  select {
+    scroll-margin-bottom: 85px;
+  }
+
+  .status a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 540px) {
+  .fields {
+    grid-template-columns: 1fr;
+  }
+
+  form {
+    padding: 1.2rem;
+  }
+
+  form .btn {
+    padding-inline: 0.6rem;
+    font-size: 0.94rem;
+  }
+
+  .contact-box {
+    gap: 0 0.85rem;
+  }
+}
+
+@media (max-width: 460px) {
+  .headbar .brand b {
+    display: block;
+  }
+}
+
+@media (max-width: 430px) {
+  .headbar .brand {
+    font-size: 1rem;
+  }
+
+  .opening-copy .actions {
+    gap: 0.75rem;
+  }
+
+  .opening-copy .btn {
+    font-size: 0.89rem;
+    padding-inline: 0.95rem;
+  }
+
+  .opening-copy .play {
+    font-size: 0.9rem;
+    gap: 6px;
+  }
+
+  .morph {
+    flex-basis: 96%;
+    height: 475px;
+  }
+
+  .morph.is-open .cover {
+    inset: 1rem 1rem calc(100% - 98px) calc(100% - 92px);
+  }
+
+  .morph.is-open .card-text h3 {
+    font-size: 1.35rem;
+    max-width: 67%;
+  }
+
+  .morph.is-open .card-text > p {
+    font-size: 0.92rem;
+  }
+
+  .card-text {
+    padding: 1.15rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .actions .btn {
+    font-size: 0.885rem;
+    padding-inline: 0.92rem;
+  }
+
+  .actions .ico {
+    width: 17px;
+  }
+
+  .btn {
+    padding-inline: 1em;
+  }
+}
+
+@media (max-width: 370px) {
+  .headbar .brand {
+    font-size: 0.9rem;
+  }
+
+  .headbar .brand img {
+    width: 31px;
+    height: 31px;
+  }
+
+  .headbar .head-apply {
+    padding-inline: 0.6rem;
+    font-size: 0.82rem;
+  }
+
+  .headbar .menu {
+    width: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .opening-copy .actions {
+    gap: 8px;
+  }
+
+  .opening-copy .play {
+    font-size: 0.84rem;
+  }
+
+  .opening-copy .btn {
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .head-apply {
+    padding-inline: 0.55rem;
+  }
+
+  .section-title h2 {
+    font-size: 1.78rem;
+  }
+
+  .opening-copy .btn {
+    padding-inline: 0.7rem;
+  }
+
+  .morph {
+    height: 490px;
+  }
+
+  .morph.is-open .card-text > p {
+    max-width: 66%;
+  }
+}

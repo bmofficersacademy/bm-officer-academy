@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the sitemap URL once the final production domain is confirmed.
+Sitemap: https://bmofficersacademy.example/sitemap.xml

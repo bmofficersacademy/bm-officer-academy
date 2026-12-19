@@ -1,0 +1,59 @@
+/* ==========================================================================
+   Animations — Keyframes, view-triggered motion, and reduced-motion guards
+   ========================================================================== */
+
+@keyframes bob {
+  0% {
+    translate: -4px -6px;
+  }
+  100% {
+    translate: 6px 7px;
+  }
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+@keyframes turn {
+  from {
+    transform: rotateX(-8deg) rotateY(0deg);
+  }
+  to {
+    transform: rotateX(-8deg) rotateY(360deg);
+  }
+}
+
+.in-view .tile,
+.in-view .tiles > div {
+  animation-play-state: running;
+}
+
+.journey.in-view path {
+  animation: draw 2.5s var(--ease) both;
+}
+
+body.paused *,
+body.still * {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .motion {
+    display: none;
+  }
+
+  .tiles > div {
+    transform: rotateX(-8deg);
+  }
+}

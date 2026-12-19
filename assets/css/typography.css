@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Typography — Local WOFF font-faces and editorial hierarchy
+   ========================================================================== */
+
+@font-face {
+  font-family: DM;
+  src: url("../fonts/dm.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: DM;
+  src: url("../fonts/dm-bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Manrope;
+  src: url("../fonts/manrope.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Playfair;
+  src: url("../fonts/playfair.woff") format("woff");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+h1,
+h2,
+h3,
+.brand {
+  font-family: var(--head), Arial, sans-serif;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  color: var(--title, var(--ink));
+}
+
+h2 {
+  font-size: clamp(2.25rem, 4.3vw, 4.1rem);
+  line-height: 1.08;
+  letter-spacing: -0.056em;
+  text-wrap: balance;
+}
+
+h3 {
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  line-height: 1.22;
+  letter-spacing: -0.032em;
+}
+
+p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+h2 + p,
+h3 + p,
+p + p {
+  margin-top: 1em;
+}
+
+em {
+  font: italic 1.07em/1.12 var(--font-serif);
+  letter-spacing: -0.05em;
+}
+
+h2 em {
+  margin-inline-start: 0.04em;
+}
+
+.eyebrow,
+.ornament,
+.scroll {
+  color: var(--gold-ink);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.77rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 30px;
+  height: 1px;
+  background: var(--gold);
+  flex-shrink: 0;
+}

@@ -1,0 +1,160 @@
+/* ==========================================================================
+   Layout — Containers, header navigation, grids, and footer
+   ========================================================================== */
+
+.wrap {
+  width: min(88%, var(--max));
+  margin-inline: auto;
+}
+
+.pad {
+  padding-block: var(--space);
+}
+
+.row,
+.controls,
+.actions,
+.contact-box a,
+.btn,
+.iconbtn,
+.play,
+.play span,
+.brand,
+nav,
+nav > a,
+.headbar,
+footer a,
+footer .wrap,
+footer .wrap > div,
+.mobile-contacts a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* Header & Navigation */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #f6f5eef5;
+  border-bottom: 1px solid #233f3526;
+  backdrop-filter: blur(8px);
+}
+
+.headbar {
+  width: min(91%, 1360px);
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--nav);
+  position: relative;
+}
+
+.brand {
+  font-family: var(--font-brand);
+  font-weight: 400;
+  font-size: clamp(1.22rem, 1.95vw, 1.78rem);
+  white-space: nowrap;
+  gap: 0.5rem;
+  letter-spacing: -0.042em;
+  min-height: 46px;
+}
+
+.brand b {
+  font-weight: inherit;
+}
+
+.brand img {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+}
+
+nav {
+  font-size: 0.95rem;
+  font-weight: 700;
+  gap: clamp(1.2rem, 2.6vw, 2.9rem);
+}
+
+nav > a,
+.mobile-contacts a,
+footer a {
+  min-height: 44px;
+}
+
+nav a:hover,
+nav a.active,
+footer a:hover,
+.contact-box a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.45rem;
+  text-decoration-thickness: 2px;
+}
+
+.head-apply {
+  min-height: 46px;
+  font-size: 0.92rem;
+  padding: 0.8rem 1.4rem;
+}
+
+.mobile-contacts,
+.menu,
+.menu .ico + .ico,
+.menu[aria-expanded="true"] .ico:first-child {
+  display: none;
+}
+
+.menu[aria-expanded="true"] .ico + .ico {
+  display: inline-block;
+}
+
+/* Reusable Grids */
+.questions,
+.apply-grid,
+.split {
+  display: grid;
+  grid-template-columns: 0.86fr 1.14fr;
+  align-items: start;
+  gap: 7%;
+}
+
+.split {
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Footer */
+footer {
+  padding-block: 2.1rem;
+  border-top: 1px solid var(--line);
+}
+
+footer .wrap {
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+footer .wrap > div {
+  flex-wrap: wrap;
+  gap: 0.25rem 1.6rem;
+}
+
+footer a {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.footer-note {
+  width: 100%;
+  margin-top: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid #233f3518;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1.5rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}

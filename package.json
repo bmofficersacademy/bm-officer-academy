@@ -1,0 +1,16 @@
+{
+  "name": "bm-officers-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone production website for BM Officers Academy",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/dev.mjs --dist",
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
