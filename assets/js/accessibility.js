@@ -6,7 +6,7 @@ export const $$ = (selector, parent = document) => Array.from(parent.querySelect
 
 export const lessMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 export const narrow = window.matchMedia('(max-width: 760px)');
-export const navBreakpoint = window.matchMedia('(max-width: 1000px)');
+export const navBreakpoint = window.matchMedia('(max-width: 1040px)');
 
 export const isQuiet = () =>
   lessMotion.matches || document.body.classList.contains('still');

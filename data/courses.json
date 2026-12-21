@@ -1,0 +1,434 @@
+[
+  {
+    "id": "nda-coaching",
+    "index": 0,
+    "slug": "nda-coaching",
+    "url": "/courses/nda-coaching/",
+    "name": "NDA",
+    "fullName": "National Defence Academy Coaching",
+    "shortSubtitle": "National Defence Academy",
+    "category": "after-12",
+    "categoryLabel": "After Class 12",
+    "enquiryOption": "NDA",
+    "heroImage": "courtyard-salute",
+    "heroAlt": "Cadets salute in formation in a school courtyard during drill",
+    "cardSummary": "Build a study plan for mathematics and general ability. Combine written practice with preparation for the SSB interview.",
+    "overview": "The National Defence Academy and Naval Academy (NDA & NA) Examination is conducted twice a year by UPSC for unmarried male and female candidates who wish to join the Army, Navy or Air Force wings. Our NDA preparation enquiry covers structured written study in Mathematics and the General Ability Test alongside SSB interview awareness and medical examination guidance.",
+    "objectives": [
+      "Build conceptual accuracy across Class 11–12 Mathematics for Paper I (300 marks).",
+      "Develop speed, comprehension and scientific/general awareness for the General Ability Test (600 marks).",
+      "Practise OMR time management with negative-marking awareness (1/3rd penalty).",
+      "Introduce structured communication, group participation and listening habits aligned with SSB interview readiness.",
+      "Provide general guidance on physical conditioning and medical examination standards."
+    ],
+    "eligibility": {
+      "cycle": "NDA & NA (I) 2027 (UPSC Notice No. 3/2027-NDA-I)",
+      "age": "16½ to 19½ years (born not earlier than 1 July 2008 and not later than 1 July 2011; verify official PDF for any revisions).",
+      "gender": "Unmarried male and female candidates.",
+      "education": "Army Wing: Class 12 pass/appearing (10+2 pattern). Air Force & Naval Wings (incl. 10+2 Cadet Entry Scheme): Class 12 pass/appearing with Physics, Chemistry and Mathematics.",
+      "maritalStatus": "Unmarried; must remain unmarried throughout training.",
+      "officialSourceLabel": "UPSC Official Website",
+      "officialSourceUrl": "https://upsc.gov.in/"
+    },
+    "durationNote": "Confirm available batch durations (foundation, regular or target track) directly with the admissions desk for session 2027–2028.",
+    "examPattern": [
+      { "paper": "Paper I — Mathematics", "questions": "120", "marks": "300", "duration": "2.5 hours" },
+      { "paper": "Paper II — General Ability Test (English: 200 + GK: 400)", "questions": "150", "marks": "600", "duration": "2.5 hours" },
+      { "paper": "Stage 2 — SSB Interview (Intelligence & Personality Test)", "questions": "5-day assessment", "marks": "900", "duration": "5 days" }
+    ],
+    "markingNote": "Objective MCQ papers conducted offline. Mathematics: +2.5 correct / −0.83 incorrect. GAT: +4 correct / −1.33 incorrect. Final merit is out of 1,800 marks.",
+    "syllabus": [
+      {
+        "title": "Mathematics (Paper I — 300 Marks)",
+        "topics": [
+          "Algebra, Matrices & Determinants",
+          "Trigonometry & Analytical Geometry (2D & 3D)",
+          "Differential & Integral Calculus and Differential Equations",
+          "Vector Algebra",
+          "Statistics & Probability"
+        ]
+      },
+      {
+        "title": "English — GAT Part A (200 Marks)",
+        "topics": [
+          "Grammar, Usage & Spotting Errors",
+          "Vocabulary, Synonyms & Antonyms",
+          "Comprehension & Cohesion in Extended Text",
+          "Ordering of Words and Sentences"
+        ]
+      },
+      {
+        "title": "General Knowledge — GAT Part B (400 Marks)",
+        "topics": [
+          "Physics (Mechanics, Optics, Electricity, Modern Basics)",
+          "Chemistry (Atomic Structure, Acids/Bases, Elements, Reactions)",
+          "General Science (Biology & Human Body Systems)",
+          "Indian History, Freedom Movement & World History",
+          "Geography (Physical, Indian & Climate Systems)",
+          "Current Events & Defence Awareness"
+        ]
+      }
+    ],
+    "trainingBreakdown": {
+      "written": "Daily subject rotation between Mathematics concepts and GAT revision, supported by topic-wise practice and timed OMR exercises.",
+      "physical": "Coordination drills, outdoor assembly discipline and team sports habits to encourage consistent fitness routines.",
+      "interview": "Listening exercises, briefing habits, self-reflection and group discussion awareness to help candidates prepare calmly for SSB Stage I and Stage II.",
+      "medicalGuidance": "General awareness of standard documentation and examination steps only. Official medical fitness is decided solely by authorised Armed Forces medical boards."
+    },
+    "faqs": [
+      {
+        "q": "Can girls apply for the NDA examination?",
+        "a": "Yes. Unmarried female candidates who meet the official age, educational and medical standards specified by UPSC are eligible to apply for NDA & NA."
+      },
+      {
+        "q": "Can I join NDA preparation while studying in Class 11 or 12?",
+        "a": "Yes. Students in Classes 6–12 can enquire about our integrated Schooling + Defence Coaching option to align board studies with early exam readiness."
+      },
+      {
+        "q": "Is negative marking applicable in NDA written papers?",
+        "a": "Yes. UPSC deducts one-third of the marks assigned to a question for each wrong response (+2.5 / −0.83 in Mathematics and +4 / −1.33 in GAT)."
+      },
+      {
+        "q": "How do I confirm NDA batch timings and fees at BM Officers Academy?",
+        "a": "Call +91 8679643130 or send a WhatsApp enquiry specifying NDA and your current class so admissions staff can share verified details."
+      }
+    ],
+    "related": ["schooling-defence-coaching", "cds-coaching", "rms-coaching"]
+  },
+  {
+    "id": "cds-coaching",
+    "index": 1,
+    "slug": "cds-coaching",
+    "url": "/courses/cds-coaching/",
+    "name": "CDS",
+    "fullName": "Combined Defence Services Coaching",
+    "shortSubtitle": "Combined Defence Services",
+    "category": "graduate",
+    "categoryLabel": "After Graduation",
+    "enquiryOption": "CDS",
+    "heroImage": "note-taking",
+    "heroAlt": "Students take notes attentively during a classroom session",
+    "cardSummary": "Plan your written preparation around the defence service you want to join. Practise English and general knowledge, then work on the interview.",
+    "overview": "The Combined Defence Services (CDS) Examination is conducted twice a year by UPSC for graduates aiming to enter the Indian Military Academy (IMA), Indian Naval Academy (INA), Air Force Academy (AFA) or Officers’ Training Academy (OTA). Enquiries cover written exam planning, SSB interview preparation and medical examination guidance.",
+    "objectives": [
+      "Align subject preparation to the chosen academy (English + GK for OTA; add Elementary Mathematics for IMA/INA/AFA).",
+      "Strengthen graduate-level English reading, grammar and sentence structuring.",
+      "Build broad awareness across History, Geography, Polity, Economy, Science and Current Affairs.",
+      "Sharpen matriculation-level Elementary Mathematics accuracy for IMA, INA and AFA candidates.",
+      "Develop structured thinking, communication and group awareness for SSB interviews."
+    ],
+    "eligibility": {
+      "cycle": "CDS (I) 2027 (UPSC Notice No. 4/2027-CDS-I)",
+      "age": "IMA & INA: born 2 Jan 2004 – 1 Jan 2009. AFA: born 2 Jan 2004 – 1 Jan 2008 (CPL relaxation up to 26 yrs: born not earlier than 2 Jan 2002). OTA: born 2 Jan 2003 – 1 Jan 2009.",
+      "gender": "IMA, INA & AFA: Men. OTA (SSC Non-Technical): Unmarried men and women (plus eligible issueless widows/divorcees per official notice).",
+      "education": "IMA/OTA: Degree in any discipline. INA: Degree in Engineering. AFA: Degree with Physics & Maths at 10+2 level, or B.E./B.Tech.",
+      "maritalStatus": "Check academy-specific marital status clauses in the official UPSC notification PDF before applying.",
+      "officialSourceLabel": "UPSC Official Website",
+      "officialSourceUrl": "https://upsc.gov.in/"
+    },
+    "durationNote": "Confirm current batch duration, timings and exam-cycle alignment with the admissions team for session 2027–2028.",
+    "examPattern": [
+      { "paper": "English (All Academies)", "questions": "Objective", "marks": "100", "duration": "2 hours" },
+      { "paper": "General Knowledge (All Academies)", "questions": "Objective", "marks": "100", "duration": "2 hours" },
+      { "paper": "Elementary Mathematics (IMA, INA & AFA only)", "questions": "Objective", "marks": "100", "duration": "2 hours" },
+      { "paper": "SSB Interview (IMA/INA/AFA: 300 | OTA: 200)", "questions": "5-day assessment", "marks": "300 / 200", "duration": "5 days" }
+    ],
+    "markingNote": "Objective MCQ papers conducted offline with 1/3rd negative marking for incorrect responses. Final merit total: 600 marks (IMA/INA/AFA) or 400 marks (OTA). Standard of Maths is Class 10 level.",
+    "syllabus": [
+      {
+        "title": "English (100 Marks — Graduate Standard)",
+        "topics": [
+          "Reading Comprehension & Inference",
+          "Spotting Errors & Sentence Improvement",
+          "Cloze Test, Ordering of Words & Sentences",
+          "Synonyms, Antonyms & Idiomatic Usage"
+        ]
+      },
+      {
+        "title": "General Knowledge (100 Marks — Graduate Standard)",
+        "topics": [
+          "Current Events & Defence Developments",
+          "Indian Polity & Constitution",
+          "Indian & World History",
+          "Geography & Environment",
+          "General Science (Physics, Chemistry, Biology)",
+          "Indian Economy Basics"
+        ]
+      },
+      {
+        "title": "Elementary Mathematics (100 Marks — IMA/INA/AFA only)",
+        "topics": [
+          "Arithmetic, Number System & Unitary Method",
+          "Algebra & Linear/Quadratic Equations",
+          "Trigonometry & Heights/Distances",
+          "Geometry (Lines, Triangles, Circles, Polygons)",
+          "Mensuration (2D Areas & 3D Volumes)",
+          "Statistics & Data Interpretation"
+        ]
+      }
+    ],
+    "trainingBreakdown": {
+      "written": "Targeted paper-wise practice with strict 2-hour mock timing, balanced across static GK, current affairs, English comprehension and Maths (where required).",
+      "physical": "Encourages regular aerobic endurance, outdoor discipline and team-oriented conditioning habits.",
+      "interview": "Practice in structured briefing, active listening, clarity of thought and group interaction for SSB readiness.",
+      "medicalGuidance": "General awareness of published examination procedures only. Official medical evaluation is conducted solely by authorised Armed Forces medical authorities."
+    },
+    "faqs": [
+      {
+        "q": "Is Mathematics compulsory for CDS OTA?",
+        "a": "No. Candidates applying exclusively for the Officers’ Training Academy (OTA — Men & Women) take only English (100 marks) and General Knowledge (100 marks)."
+      },
+      {
+        "q": "Can final-year degree students apply for CDS?",
+        "a": "Yes, candidates appearing in their final-year degree examinations may apply subject to submitting proof of passing by the deadline specified in the official UPSC notification."
+      },
+      {
+        "q": "How is CDS different from NDA?",
+        "a": "NDA is entered after Class 12 (ages 16½–19½), whereas CDS is a graduate-level entry (ages 19–25 depending on the academy)."
+      },
+      {
+        "q": "How do I check current CDS fees and batch dates?",
+        "a": "Share your preferred academy (IMA/INA/AFA/OTA) and degree status via the enquiry form or call +91 8679643130."
+      }
+    ],
+    "related": ["nda-coaching", "schooling-defence-coaching", "sainik-school-coaching"]
+  },
+  {
+    "id": "rms-coaching",
+    "index": 2,
+    "slug": "rms-coaching",
+    "url": "/courses/rms-coaching/",
+    "name": "RMS",
+    "fullName": "Rashtriya Military Schools (CET) Coaching",
+    "shortSubtitle": "Rashtriya Military Schools",
+    "category": "school-entrance",
+    "categoryLabel": "School Entrance",
+    "enquiryOption": "RMS",
+    "heroImage": "outdoor-study",
+    "heroAlt": "Students writing an outdoor practice test on the lawn under trees",
+    "cardSummary": "Prepare for the school entrance test with short exercises in reasoning, language and mathematics. Ask which class you can apply for.",
+    "overview": "Rashtriya Military Schools conduct the Common Entrance Test (CET) for admission to Class 6 and Class 9. Strong foundational habits in reading, reasoning, mathematics and general awareness help young learners approach the OMR exam and follow-up interview calmly and confidently.",
+    "objectives": [
+      "Build clear basics aligned to CBSE Class 5 (for Class 6 CET) or Class 8 (for Class 9 CET).",
+      "Develop steady reasoning skills through pattern, series and classification exercises.",
+      "Improve reading comprehension and grammar accuracy for English and Hindi sections.",
+      "Encourage neat OMR sheet habits, time pacing and calm interview communication."
+    ],
+    "eligibility": {
+      "cycle": "RMS CET (Academic Session 2027–2028)",
+      "age": "Class 6: 10–13 years as on 31 March 2027 (born 1 Apr 2014 – 31 Mar 2017). Class 9: 13–16 years as on 31 March 2027 (born 1 Apr 2011 – 31 Mar 2014). 6 months upper-age relaxation applies for wards of KIA personnel.",
+      "gender": "Open to both boys and girls (check reservation and school-specific rules in the official brochure).",
+      "education": "Class 6: Studying in / passed Class 5 from a recognised school. Class 9: Passed Class 8 from a recognised school prior to admission.",
+      "maritalStatus": "School-level admission; refer to official RMS/testing agency bulletin for complete criteria.",
+      "officialSourceLabel": "Rashtriya Military Schools Portal",
+      "officialSourceUrl": "https://www.rashtriyamilitaryschools.edu.in/"
+    },
+    "durationNote": "Confirm class-specific batch schedule and preparation start date with the admissions desk for session 2027–2028.",
+    "examPattern": [
+      { "paper": "Class 6 — English (Qualifying only, 35% min.)", "questions": "50", "marks": "50", "duration": "Included in CET" },
+      { "paper": "Class 6 — Mathematics, Intelligence & GK (40% min. each)", "questions": "150 (50 each)", "marks": "150", "duration": "Included in CET" },
+      { "paper": "Class 6 — Interview", "questions": "Oral", "marks": "20", "duration": "Shortlisted candidates" },
+      { "paper": "Class 9 — Paper I (English 50, Social Sci 30, Hindi 20) & Paper II (Maths 50, Science 50)", "questions": "Objective", "marks": "200 + 50 Interview", "duration": "50% aggregate to qualify" }
+    ],
+    "markingNote": "Class 6 merit counts Mathematics + Intelligence + GK (150) + Interview (20); English is qualifying. Class 9 merit counts Paper I + Paper II (200) + Interview (50). Class 6 is bilingual (English/Hindi); Class 9 is English medium.",
+    "syllabus": [
+      {
+        "title": "Class 6 Entry Focus (Class 5 Standard)",
+        "topics": [
+          "Mathematics: Number System, Fractions, Decimals, LCM/HCF, Area & Perimeter, Percentage",
+          "Intelligence: Analogies, Odd One Out, Coding-Decoding, Number & Figure Series",
+          "General Knowledge & Current Affairs: India, Science Basics, Sports, National Symbols",
+          "English (Qualifying): Comprehension, Grammar, Vocabulary, Spelling"
+        ]
+      },
+      {
+        "title": "Class 9 Entry Focus (Class 8 Standard)",
+        "topics": [
+          "Mathematics: Rational Numbers, Algebra, Mensuration, Geometry, Data Handling",
+          "Science: Force, Friction, Light, Sound, Cells, Metals & Non-Metals",
+          "English: Reading, Grammar, Error Spotting, Active/Passive & Speech",
+          "Social Science & Hindi: NCERT Class 8 History, Geography, Civics & Hindi Grammar"
+        ]
+      }
+    ],
+    "trainingBreakdown": {
+      "written": "Short, age-appropriate concept blocks paired with regular OMR worksheets and error review.",
+      "physical": "Healthy outdoor assembly, games and posture habits suited to school-age learners.",
+      "interview": "Polite speaking, self-introduction and general awareness conversations to build confidence for the RMS interview stage.",
+      "medicalGuidance": "Families are briefed on the official RMS admission sequence; medical fitness is decided only by authorised authorities."
+    },
+    "faqs": [
+      {
+        "q": "Are English marks added to the RMS Class 6 final merit list?",
+        "a": "No. For Class 6, candidates must meet the minimum qualifying mark (35%) in English, while the final merit list uses Mathematics, Intelligence, General Knowledge and Interview marks."
+      },
+      {
+        "q": "Can girls apply for Rashtriya Military Schools?",
+        "a": "Yes. Both boys and girls can apply as per current RMS guidelines; confirm school-wise vacancies and seat policies on the official portal."
+      },
+      {
+        "q": "Can my child prepare for both RMS and Sainik School together?",
+        "a": "Yes, there is significant overlap across Maths, Intelligence, Language and GK/Science. Mention both exams when enquiring so staff can suggest a balanced plan."
+      }
+    ],
+    "related": ["sainik-school-coaching", "schooling-defence-coaching", "nda-coaching"]
+  },
+  {
+    "id": "sainik-school-coaching",
+    "index": 3,
+    "slug": "sainik-school-coaching",
+    "url": "/courses/sainik-school-coaching/",
+    "name": "Sainik School",
+    "fullName": "Sainik School (AISSEE) Entrance Coaching",
+    "shortSubtitle": "Sainik School entrance",
+    "category": "school-entrance",
+    "categoryLabel": "School Entrance",
+    "enquiryOption": "Sainik School",
+    "heroImage": "school-grounds",
+    "heroAlt": "Students lined up on the lawn beside a school building during assembly",
+    "cardSummary": "Work through age-appropriate practice questions and build reading accuracy. Discuss the entrance test for your child’s intended class.",
+    "overview": "The All India Sainik Schools Entrance Examination (AISSEE) is conducted by the National Testing Agency (NTA) for admissions into Class 6 and Class 9 across Sainik Schools. Preparation focuses on steady concept clarity, accurate OMR answering and calm test temperament.",
+    "objectives": [
+      "Master Class 5 (for Class 6) or Class 8 (for Class 9) NCERT/CBSE mathematical foundations.",
+      "Build logical and visual reasoning accuracy for the Intelligence section.",
+      "Strengthen language comprehension, grammar and vocabulary.",
+      "Practise full-length timed mock papers with zero-panic pacing (no negative marking)."
+    ],
+    "eligibility": {
+      "cycle": "AISSEE 2027 (Academic Year 2027–2028)",
+      "age": "Class 6: 10–12 years as on 31 March 2027 (born 1 Apr 2015 – 31 Mar 2017). Class 9: 13–15 years as on 31 March 2027 (born 1 Apr 2012 – 31 Mar 2014).",
+      "gender": "Open for both boys and girls (Class 9 girls subject to available school vacancies).",
+      "education": "Class 6: Passing/passed Class 5 from a recognised school. Class 9: Passed/appearing Class 8 from a recognised school.",
+      "maritalStatus": "School-level admission; refer to the official NTA AISSEE Information Bulletin for reservation and domicile rules.",
+      "officialSourceLabel": "NTA AISSEE Official Portal",
+      "officialSourceUrl": "https://exams.nta.nic.in/sainik-school-society/"
+    },
+    "durationNote": "Confirm upcoming preparation schedule and class options directly with the admissions desk.",
+    "examPattern": [
+      { "paper": "Class 6 — Maths (150), Intelligence (50), Language (50), GK (50)", "questions": "125", "marks": "300", "duration": "2 hrs 30 mins" },
+      { "paper": "Class 9 — Maths (200), Intelligence (50), English (50), Gen. Sci (50), Soc. Sci (50)", "questions": "150", "marks": "400", "duration": "3 hours" }
+    ],
+    "markingNote": "OMR-based Multiple Choice Questions. There is NO negative marking. General category qualifying criteria: minimum 25% in each subject and 40% aggregate (SC/ST exempted from minimums; check official bulletin for current year rules).",
+    "syllabus": [
+      {
+        "title": "Class 6 Syllabus Overview (300 Marks)",
+        "topics": [
+          "Mathematics (50 Q × 3 = 150): Natural Numbers, LCM/HCF, Fractions, Ratio, Percentage, Profit/Loss, Area/Perimeter, Volume",
+          "Intelligence (25 Q × 2 = 50): Analogies, Visual/Spatial Reasoning, Series, Coding-Decoding",
+          "Language (25 Q × 2 = 50): Comprehension, Synonyms/Antonyms, Tenses, Prepositions, Sentence Structure",
+          "General Knowledge (25 Q × 2 = 50): Science Basics, Indian Heritage, Polity, Sports & Current Affairs"
+        ]
+      },
+      {
+        "title": "Class 9 Syllabus Overview (400 Marks)",
+        "topics": [
+          "Mathematics (50 Q × 4 = 200): Rational Numbers, Linear Equations, Squares/Cubes, Algebra, Mensuration, Compound Interest, Geometry",
+          "Intelligence (25 Q × 2 = 50): Verbal & Non-Verbal Reasoning, Direction Sense, Ranking, Coding",
+          "English (25 Q × 2 = 50): Error Spotting, Active/Passive, Reported Speech, Vocabulary, Comprehension",
+          "General Science (25 Q × 2 = 50): Cell, Force, Friction, Light, Sound, Metals/Non-Metals, Solar System",
+          "Social Science (25 Q × 2 = 50): Modern Indian History, Resources, Agriculture, Indian Constitution & Parliament"
+        ]
+      }
+    ],
+    "trainingBreakdown": {
+      "written": "Structured chapter-by-chapter worksheets, revision flashcards and timed OMR test drills with careful error analysis.",
+      "physical": "Outdoor sports and assembly routines to balance screen-free study with healthy energy.",
+      "interview": "No formal interview stage in AISSEE — preparation stays focused on written accuracy, while developing confident spoken expression for school life.",
+      "medicalGuidance": "Final admission depends on e-counselling merit, document verification and official medical examination standards."
+    },
+    "faqs": [
+      {
+        "q": "Is there negative marking in AISSEE?",
+        "a": "No. AISSEE does not deduct marks for incorrect answers, though careful reading avoids careless mistakes."
+      },
+      {
+        "q": "Is the Class 9 AISSEE paper conducted in Hindi as well?",
+        "a": "No. As per official NTA guidelines, the AISSEE Class 9 question paper is conducted in English only, while Class 6 offers English, Hindi and listed regional languages."
+      },
+      {
+        "q": "What is the age difference between Sainik School and RMS?",
+        "a": "For Class 6, Sainik School allows 10–12 years while RMS allows 10–13 years (as on 31 March 2027). Use our interactive Age Calculator to check both windows together."
+      }
+    ],
+    "related": ["rms-coaching", "schooling-defence-coaching", "nda-coaching"]
+  },
+  {
+    "id": "schooling-defence-coaching",
+    "index": 4,
+    "slug": "schooling-defence-coaching",
+    "url": "/courses/schooling-defence-coaching/",
+    "name": "Schooling",
+    "fullName": "Schooling + Defence Coaching (Classes 6–12)",
+    "shortSubtitle": "Defence coaching · Classes 6–12",
+    "category": "schooling",
+    "categoryLabel": "Integrated Schooling",
+    "enquiryOption": "Schooling + Defence Coaching",
+    "heroImage": "classroom-lesson",
+    "heroAlt": "Cadets in green berets listening attentively to an instructor in class",
+    "cardSummary": "Balance regular schoolwork with early defence preparation. Ask how the study timetable and outdoor activities fit around your child’s class.",
+    "overview": "Our Schooling + Defence Coaching enquiry covers Classes 6–12 for families seeking to align regular academic study with disciplined defence awareness and entrance exam readiness. Speak directly with admissions staff to confirm participating classes, partner schooling details (if applicable) and daily schedules for session 2027–2028.",
+    "objectives": [
+      "Keep core school subjects and board-exam fundamentals strong alongside competitive prep.",
+      "Introduce age-appropriate reasoning, language and mathematics practice progressively from Class 6 onward.",
+      "Cultivate morning assembly discipline, punctuality, note-taking and outdoor sports habits.",
+      "Map realistic long-term milestones: RMS/Sainik School in earlier grades, transitioning toward NDA readiness in Classes 11–12."
+    ],
+    "eligibility": {
+      "cycle": "Academic Session 2027–2028",
+      "age": "School-age applicants entering Classes 6 to 12 (confirm exact age/transfer requirements with admissions staff).",
+      "gender": "Enquire with admissions staff regarding current class-wise availability.",
+      "education": "Students moving into Classes 6–12 from a recognised school.",
+      "maritalStatus": "Not applicable (school-level programme).",
+      "officialSourceLabel": "Enquire for Session Details",
+      "officialSourceUrl": "/admissions/?program=schooling-defence-coaching"
+    },
+    "durationNote": "Annual academic session alignment (2027–2028). Confirm school board, daily timetable, city availability and admission procedure directly before enrolling.",
+    "examPattern": [
+      { "paper": "Classes 6–8 Track", "questions": "Foundation", "marks": "School + Entrance", "duration": "RMS / Sainik School readiness" },
+      { "paper": "Classes 9–10 Track", "questions": "Pre-NDA Habits", "marks": "Board + Reasoning", "duration": "Core Maths, Science & English" },
+      { "paper": "Classes 11–12 Track", "questions": "NDA Alignment", "marks": "Board + NDA Written", "duration": "Maths, GAT & SSB awareness" }
+    ],
+    "markingNote": "Note: Specific school board affiliation, residential/hostel availability and fee structures are confirmed exclusively in writing by admissions staff prior to enrolment.",
+    "syllabus": [
+      {
+        "title": "Academic Core & Board Balance",
+        "topics": [
+          "Regular school curriculum support matched to student's current class",
+          "Mathematics fundamentals strengthening toward competitive problem-solving",
+          "English reading, grammar, writing clarity and spoken confidence",
+          "Science & Social Studies conceptual understanding"
+        ]
+      },
+      {
+        "title": "Early Defence & Personality Habits",
+        "topics": [
+          "Structured note-taking and weekly self-revision checklists",
+          "Outdoor drills, morning assembly and team sports participation",
+          "General awareness discussions and active listening practice",
+          "Age-appropriate exposure to defence careers and examination timelines"
+        ]
+      }
+    ],
+    "trainingBreakdown": {
+      "written": "Coordinated study timetable designed so competitive practice reinforces schoolwork rather than competing with it.",
+      "physical": "Outdoor formation, assembly discipline and team play supporting healthy physical development for growing students.",
+      "interview": "Early communication skills — speaking in front of a group, leading an assembly and listening constructively.",
+      "medicalGuidance": "Parents receive clear, factual guidance about future official examination standards without making premature medical assurances."
+    },
+    "faqs": [
+      {
+        "q": "Which classes are covered in the Schooling + Defence Coaching enquiry?",
+        "a": "The enquiry covers Classes 6 through 12 for academic session 2027–2028. Confirm exact openings and syllabus integration for your child’s specific class before visiting."
+      },
+      {
+        "q": "Does BM Officers Academy offer hostel or boarding facilities?",
+        "a": "Residential and hostel details are not published online until confirmed in writing. Please ask admissions staff directly via call (+91 8679643130) or WhatsApp (+91 9458376581)."
+      },
+      {
+        "q": "How does early schooling help with NDA later?",
+        "a": "Consistent habits in Class 9–12 Mathematics, English reading, general knowledge and daily physical discipline ease the transition to UPSC NDA preparation after Class 10."
+      }
+    ],
+    "related": ["nda-coaching", "rms-coaching", "sainik-school-coaching"]
+  }
+]

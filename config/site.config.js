@@ -1,5 +1,6 @@
 /**
- * Central site configuration for BM Officers Academy.
+ * Central runtime site configuration for BM Officers Academy.
+ * Mirrors verified values in `data/academy.json`.
  * Update `siteUrl` once the final production domain is confirmed.
  * Do not store API keys, tokens, or private credentials in this file.
  */
@@ -10,9 +11,9 @@ export const SITE_CONFIG = Object.freeze({
   language: 'en-IN',
   themeColor: '#f6f5ee',
 
-  // Leave blank or update when the production domain is confirmed.
+  // Update when the final production domain is confirmed.
   siteUrl: 'https://bmofficersacademy.example',
-  ogImagePath: 'assets/images/assembly-leader.webp',
+  ogImagePath: '/assets/images/assembly-leader.webp',
 
   contact: Object.freeze({
     email: 'bmofficersacademy@gmail.com',
@@ -23,6 +24,10 @@ export const SITE_CONFIG = Object.freeze({
     whatsappUrl: 'https://wa.me/919458376581',
   }),
 
+  // Optional future server-side form endpoint (e.g. Formspree or serverless API route).
+  // Keep `null` to use the verified WhatsApp draft handoff. Never commit secrets here.
+  enquiryEndpoint: null,
+
   programs: Object.freeze([
     'NDA',
     'CDS',
@@ -30,14 +35,5 @@ export const SITE_CONFIG = Object.freeze({
     'Sainik School',
     'Schooling + Defence Coaching',
     'General Enquiry',
-  ]),
-
-  // Update only after the academy verifies locations, hours, and handles.
-  pendingConfirmation: Object.freeze([
-    'Production domain name for canonical URL and sitemap',
-    'Exact branch street address(es) and Google Business Profile link',
-    'Current batch start dates and fee structure',
-    'Official logo mark and founder portrait approval',
-    'Public release permissions for photographs and parade video',
   ]),
 });

@@ -1,0 +1,195 @@
+{
+  "brandName": "BM Officers Academy",
+  "legalName": "BM Officers Academy",
+  "shortName": "BM Officers",
+  "tagline": "Defence education & officer preparation",
+  "session": "2027–2028",
+  "language": "en-IN",
+  "themeColor": "#f6f5ee",
+  "accentColor": "#233f35",
+  "siteUrl": "https://bmofficersacademy.example",
+  "siteUrlIsPlaceholder": true,
+  "logoPath": "/assets/icons/officer-experience.svg",
+  "ogImagePath": "/assets/images/assembly-leader.webp",
+  "ogImageAlt": "A student leads a morning assembly from a raised platform",
+  "copyrightYear": "2026",
+  "lastUpdated": "2026-12-21",
+  "contact": {
+    "email": "bmofficersacademy@gmail.com",
+    "phoneDisplay": "+91 8679643130",
+    "phoneHref": "tel:+918679643130",
+    "whatsappDisplay": "+91 9458376581",
+    "whatsappDigits": "919458376581",
+    "whatsappUrl": "https://wa.me/919458376581",
+    "address": null,
+    "hours": null,
+    "mapUrl": null
+  },
+  "social": {
+    "facebook": null,
+    "instagram": null,
+    "youtube": null,
+    "linkedin": null
+  },
+  "announcement": {
+    "enabled": true,
+    "badge": "2027–2028",
+    "text": "Admission enquiries open for NDA, CDS, RMS, Sainik School & Schooling + Defence Coaching.",
+    "ctaLabel": "Enquire now",
+    "ctaHref": "/admissions/"
+  },
+  "features": {
+    "directorsMessage": false,
+    "facultyRoster": false,
+    "verifiedResults": false,
+    "feeTables": false,
+    "upcomingBatchDates": false,
+    "hostelAndMess": false,
+    "scholarship": false,
+    "onlineCoaching": false,
+    "downloadableBrochure": false,
+    "testimonials": false,
+    "whatsappEnquiry": true,
+    "ageCalculator": true,
+    "examNotifications": true,
+    "blogs": true,
+    "gallery": true
+  },
+  "highlights": [
+    {
+      "value": "5 Tracks",
+      "label": "NDA, CDS, RMS, Sainik School & Integrated Schooling"
+    },
+    {
+      "value": "Classes 6–12",
+      "label": "Schooling + Defence Coaching enquiry track"
+    },
+    {
+      "value": "2027–2028",
+      "label": "Current academic session enquiries open"
+    },
+    {
+      "value": "Written + SSB",
+      "label": "Combined exam, interview & medical exam guidance"
+    }
+  ],
+  "whyChoose": [
+    {
+      "icon": "compass",
+      "title": "Discipline Before Everything",
+      "description": "Structured daily habits — turning up on time, staying organised and keeping a steady study rhythm — form the foundation before any examination."
+    },
+    {
+      "icon": "book",
+      "title": "Concept-First Written Prep",
+      "description": "Focused practice across mathematics, English, reasoning and general awareness, tailored to the exam level of each school entrance or officer entry."
+    },
+    {
+      "icon": "users",
+      "title": "SSB & Interview Awareness",
+      "description": "Alongside written papers, students practise listening, group participation, clear expression and briefing awareness needed for interviews."
+    },
+    {
+      "icon": "sunrise",
+      "title": "Physical & Team Routine",
+      "description": "Formation drills, outdoor briefings and team sports reinforce stamina, coordination and mutual accountability off the desk."
+    },
+    {
+      "icon": "shield",
+      "title": "Transparent Parent Guidance",
+      "description": "Families can discuss the right class, exam timeline and preparation route directly on call, WhatsApp or email before committing."
+    },
+    {
+      "icon": "flag",
+      "title": "Honest Official Sources",
+      "description": "Every exam calendar, eligibility checker and syllabus overview links directly to official UPSC, NTA, RMS and armed forces portals."
+    }
+  ],
+  "trainingPillars": [
+    {
+      "step": "01",
+      "title": "Aspiration",
+      "summary": "Clarify the right defence entry route — school entrance, NDA after Class 12, or CDS after graduation."
+    },
+    {
+      "step": "02",
+      "title": "Preparation",
+      "summary": "Give each subject structured weekly time with regular written practice and revision notes."
+    },
+    {
+      "step": "03",
+      "title": "Discipline",
+      "summary": "Pair classroom focus with outdoor fitness, punctuality and consistent daily routines."
+    },
+    {
+      "step": "04",
+      "title": "Confidence",
+      "summary": "Build communication, active listening and teamwork through group activities and briefings."
+    },
+    {
+      "step": "05",
+      "title": "Readiness",
+      "summary": "Track progress against official exam dates, age windows and interview expectations."
+    }
+  ],
+  "officialPortals": [
+    {
+      "name": "UPSC (NDA & CDS)",
+      "url": "https://upsc.gov.in/",
+      "description": "Official notifications, annual examination calendar, syllabi, admit cards and results for NDA & NA and CDS."
+    },
+    {
+      "name": "Join Indian Army",
+      "url": "https://joinindianarmy.nic.in/",
+      "description": "Official Indian Army recruitment portal for officer entries, SSB notices and rally schedules."
+    },
+    {
+      "name": "Join Indian Navy",
+      "url": "https://www.joinindiannavy.gov.in/",
+      "description": "Official Indian Navy officer and sailor recruitment updates and eligibility notices."
+    },
+    {
+      "name": "Indian Air Force (AFCAT)",
+      "url": "https://afcat.cdac.in/",
+      "description": "Official AFCAT examination portal managed by C-DAC for Indian Air Force officer entries."
+    },
+    {
+      "name": "NTA AISSEE (Sainik School)",
+      "url": "https://exams.nta.nic.in/sainik-school-society/",
+      "description": "Official All India Sainik Schools Entrance Examination bulletins and application portal."
+    },
+    {
+      "name": "Rashtriya Military Schools",
+      "url": "https://www.rashtriyamilitaryschools.edu.in/",
+      "description": "Official RMS portal for Common Entrance Test (CET) notices for Class 6 and Class 9 admissions."
+    },
+    {
+      "name": "RIMC Dehradun",
+      "url": "https://rimc.edu.in/",
+      "description": "Official Rashtriya Indian Military College information and entrance guidance portal."
+    }
+  ],
+  "seoDefaults": {
+    "titleSuffix": " | BM Officers Academy",
+    "defaultDescription": "Explore defence education and entrance preparation at BM Officers Academy for NDA, CDS, RMS, Sainik School and integrated Schooling + Defence Coaching (2027–2028)."
+  },
+  "pendingConfirmation": [
+    "Final production domain name (currently using placeholder bmofficersacademy.example)",
+    "Exact street address(es), active city branch confirmations (earlier legacy flyers referenced Dehradun and Bareilly) and Google Map link",
+    "Director/founder name, role, bio, message and approved portrait",
+    "Faculty roster, designations, qualifications and portrait approvals",
+    "Current batch start dates, seat counts and weekly timetables",
+    "Approved fee structure, instalment options and written refund policy",
+    "Hostel, mess and residential facility details (only if offered)",
+    "Scholarship scheme, test names and eligibility criteria (only if offered)",
+    "Online coaching availability and platform details (only if offered)",
+    "Standalone courses confirmation (SSB-only, AFCAT, Agniveer, RIMC, Army/Navy/Air Force recruitment)",
+    "Verified student selections, exam roll numbers, photographs and guardian consent",
+    "Genuine parent/student testimonials with written permission to publish",
+    "Downloadable PDF brochures, previous-year papers and original study notes",
+    "Media release permissions and guardian consent for identifiable minors in existing photographs and training.mp4",
+    "Official logo vector approval and social media profile handles",
+    "Final legal approval for Privacy Policy, Terms & Conditions and Refund Policy drafts",
+    "Server-side form backend endpoint (optional — currently uses transparent WhatsApp draft handoff)"
+  ]
+}

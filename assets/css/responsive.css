@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Responsive — Breakpoints from desktop down to 320px small mobile
+   Responsive — Tested targets: 320, 375, 390, 414, 768, 1024, 1440, 1920px
    ========================================================================== */
 
 @media (min-width: 761px) {
@@ -27,23 +27,28 @@
   }
 }
 
-@media (max-width: 1160px) {
+@media (max-width: 1180px) {
   .headbar.wrap {
-    width: 93%;
+    width: 94%;
   }
 
-  nav {
-    gap: 1.2vw;
-    font-size: 0.89rem;
+  .primary-nav {
+    gap: 1.05rem;
+    font-size: 0.88rem;
   }
 
   .head-apply {
-    padding-inline: 1.1rem;
+    padding-inline: 1.05rem;
+    font-size: 0.86rem;
   }
 
-  .apply-grid {
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 5%;
+  .nav-dropdown-wide {
+    min-width: 430px;
+    left: -120px;
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -85,7 +90,7 @@
   }
 
   .opening-copy .btn {
-    padding: 1rem 1.15rem;
+    padding: 0.95rem 1.15rem;
   }
 
   .morph {
@@ -103,15 +108,27 @@
   .road > div {
     padding-inline: 0.35rem;
   }
-}
 
-@media (max-width: 1000px) {
-  :root {
-    --nav: 70px;
+  .course-hub-grid,
+  .guides-grid,
+  .related-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .wrap {
-    width: 90%;
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+
+  .article-layout {
+    grid-template-columns: 230px 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 1040px) {
+  :root {
+    --nav: 70px;
   }
 
   .menu {
@@ -128,42 +145,70 @@
     gap: 8px;
   }
 
-  nav {
+  .primary-nav {
     position: absolute;
     inset: calc(100% + 5px) 0 auto;
     display: none;
     background: #ffffff;
-    box-shadow: 0 20px 36px #0e344724;
+    box-shadow: 0 20px 38px #0e344728;
     border: 1px solid var(--line);
-    border-radius: var(--r);
-    padding: 1rem 1.5rem;
-    max-height: calc(100dvh - 155px);
+    border-radius: 14px;
+    padding: 0.85rem 1.25rem 1.15rem;
+    max-height: calc(100dvh - 165px);
     overflow: auto;
     font-size: 1rem;
     overscroll-behavior: contain;
   }
 
-  nav.open {
+  .primary-nav.open {
     display: block;
   }
 
-  nav > a {
-    border-bottom: 1px solid var(--line);
+  .primary-nav > a,
+  .nav-trigger {
+    border-bottom: 1px solid #233f3518;
     min-height: 48px;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-dropdown,
+  .nav-dropdown-wide {
+    position: static;
+    min-width: 0;
+    border: 0;
+    box-shadow: none;
+    padding: 0.35rem 0 0.65rem 0.6rem;
+    background: #f8f9f5;
+    border-radius: 10px;
+    margin: 0.35rem 0 0.55rem;
+  }
+
+  .dd-grid {
+    grid-template-columns: 1fr;
   }
 
   .mobile-contacts {
     display: flex;
     flex-wrap: wrap;
-    gap: 0 1.5rem;
+    gap: 0 1.4rem;
     color: var(--accent);
-    padding-top: 0.7rem;
+    padding-top: 0.65rem;
   }
 
   .questions,
-  .apply-grid {
+  .apply-grid,
+  .course-detail-grid,
+  .calc-layout,
+  .page-hero.has-media .page-hero-inner,
+  .featured-guide {
     gap: 2rem;
     grid-template-columns: 1fr;
+  }
+
+  .featured-guide-media {
+    min-height: 240px;
+    aspect-ratio: 16 / 10;
   }
 
   .contact-box {
@@ -172,79 +217,122 @@
     gap: 0 1.8rem;
   }
 
-  .split {
+  .split,
+  .split-balanced {
     gap: 4%;
   }
 
+  .split-reverse > :first-child {
+    order: 0;
+  }
+
   .apply-grid {
-    max-width: 740px;
+    max-width: 760px;
+  }
+
+  .article-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .article-toc {
+    position: static;
   }
 }
 
-@media (min-width: 761px) and (max-width: 850px) {
-  .opening h1 {
-    font-size: 6.6vw;
+@media (max-width: 900px) {
+  .highlights-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .opening-copy .actions {
-    gap: 0.7rem;
+  .highlight-item {
+    border-right: 0;
+    padding-right: 0;
   }
 
-  .opening-copy .btn {
-    padding-inline: 1rem;
+  .pillars-grid,
+  .pillars-grid.cols-2,
+  .tool-banner-grid,
+  .exam-rules-grid,
+  .steps-grid.cols-4 {
+    grid-template-columns: 1fr 1fr;
   }
 
-  .opening-copy .play {
-    gap: 0.45rem;
-  }
-
-  .tile-5 {
-    bottom: 11%;
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
   }
 }
 
 @media (max-width: 760px) {
   :root {
-    --nav: 65px;
-    --space: 3.6rem;
+    --nav: 64px;
+    --space: 3.4rem;
+  }
+
+  body {
+    padding-bottom: 66px;
+  }
+
+  .mobile-action-bar {
+    display: flex;
+  }
+
+  .hide-mobile {
+    display: none;
+  }
+
+  .announcement-inner {
+    font-size: 0.78rem;
+    padding-block: 0.35rem;
+    gap: 0.3rem 0.6rem;
+    min-height: 34px;
+  }
+
+  .announcement-inner p {
+    gap: 0.35rem 0.5rem;
+    line-height: 1.3;
+  }
+
+  .announcement-bar .badge-pill {
+    font-size: 0.68rem;
+    padding: 0.1rem 0.45rem;
+  }
+
+  .announcement-link {
+    font-size: 0.78rem;
   }
 
   .headbar.wrap {
-    width: 92%;
+    width: 93%;
   }
 
   .headbar {
-    gap: 0.3rem;
+    gap: 0.35rem;
   }
 
   .brand {
-    font-size: 1.08rem;
+    font-size: 1.06rem;
     gap: 6px;
   }
 
   .brand img {
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
   }
 
   .brand span {
     line-height: 1.1;
   }
 
-  .headbar .brand b {
-    display: inline;
-  }
-
   .head-apply {
-    font-size: 0.875rem;
-    padding: 0.72rem 0.9rem;
-    min-height: 44px;
+    font-size: 0.84rem;
+    padding: 0.62rem 0.85rem;
+    min-height: 40px;
   }
 
   .menu {
     width: 44px;
     height: 44px;
-    margin-right: 0;
   }
 
   .menu .ico {
@@ -252,33 +340,43 @@
     height: 24px;
   }
 
-  .split {
+  .split,
+  .split-balanced,
+  .pillars-grid,
+  .pillars-grid.cols-2,
+  .tool-banner-grid,
+  .course-hub-grid,
+  .guides-grid,
+  .related-grid,
+  .gallery-grid,
+  .exam-rules-grid,
+  .steps-grid,
+  .steps-grid.cols-4,
+  .notif-dates,
+  .footer-grid {
     grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .split,
+  .split-balanced {
     gap: 1.75rem;
   }
 
-  .questions summary {
+  .questions summary,
+  .questions-flat summary {
     font-size: 1rem;
   }
 
   .actions {
-    margin-top: 1.45rem;
+    margin-top: 1.4rem;
     gap: 0.6rem;
   }
 
   .actions .btn {
-    padding: 0.85rem 1.15rem;
-    min-height: 49px;
-    font-size: 0.94rem;
-  }
-
-  .contact-box a {
-    font-size: 1rem;
-  }
-
-  .eyebrow {
-    font-size: 0.76rem;
-    margin-bottom: 0.75rem;
+    padding: 0.8rem 1.15rem;
+    min-height: 46px;
+    font-size: 0.92rem;
   }
 
   .opening {
@@ -359,10 +457,6 @@
     object-position: 50% 67%;
   }
 
-  .tile:focus-visible {
-    z-index: 3;
-  }
-
   .opening h1 {
     font-size: min(12vw, 4.5rem);
   }
@@ -382,14 +476,6 @@
     font-size: 1rem;
   }
 
-  .opening-copy .actions {
-    gap: 1.15rem;
-  }
-
-  .opening-copy .btn {
-    font-size: 0.92rem;
-  }
-
   .scroll,
   .motion {
     display: none;
@@ -405,16 +491,13 @@
   }
 
   .section-title {
-    gap: 0.5rem;
+    gap: 0.65rem;
     align-items: end;
+    flex-wrap: wrap;
   }
 
   .section-title h2 {
-    font-size: clamp(1.95rem, 7.6vw, 2.65rem);
-  }
-
-  .section-title .controls {
-    flex-shrink: 0;
+    font-size: clamp(1.9rem, 7.2vw, 2.55rem);
   }
 
   .shelf {
@@ -423,11 +506,11 @@
 
   .morph {
     flex-basis: min(91%, 380px);
-    height: 465px;
+    height: 485px;
   }
 
   .card-text {
-    padding: 1.35rem;
+    padding: 1.3rem;
   }
 
   .journey .eyebrow {
@@ -448,7 +531,7 @@
     text-align: left;
     margin: 0;
     min-height: 95px;
-    padding: 0 0 1.65rem 80px;
+    padding: 0 0 1.6rem 76px;
   }
 
   .road > div:last-child {
@@ -473,15 +556,6 @@
     position: absolute;
     left: 0;
     top: 0;
-  }
-
-  .road h3 {
-    font-size: 1.2rem;
-  }
-
-  .road p {
-    margin-top: 0.45rem;
-    font-size: 1rem;
   }
 
   .rail {
@@ -517,11 +591,7 @@
   }
 
   .rail-info .actions {
-    margin-top: 1.4rem;
-  }
-
-  .apply-grid > div {
-    padding: 0;
+    margin-top: 1.3rem;
   }
 
   .tiles {
@@ -557,17 +627,18 @@
     transform: rotate(7deg);
   }
 
-  .ending {
-    padding-inline: 5%;
+  .highlights-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding-block: 1.3rem;
   }
 
-  footer .wrap {
-    display: grid;
+  .age-readout {
     gap: 0.5rem;
   }
 
-  footer .wrap > div {
-    gap: 0 1.1rem;
+  .age-box {
+    padding: 0.75rem 0.45rem;
   }
 
   .view-foot {
@@ -575,20 +646,10 @@
     font-size: 0.9rem;
   }
 
-  .controls {
-    gap: 7px;
-  }
-
   input,
   textarea,
   select {
-    scroll-margin-bottom: 85px;
-  }
-
-  .status a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
+    scroll-margin-bottom: 95px;
   }
 }
 
@@ -597,17 +658,18 @@
     grid-template-columns: 1fr;
   }
 
-  form {
-    padding: 1.2rem;
-  }
-
-  form .btn {
-    padding-inline: 0.6rem;
-    font-size: 0.94rem;
+  .enquiry-form,
+  .calc-card {
+    padding: 1.15rem;
   }
 
   .contact-box {
-    gap: 0 0.85rem;
+    gap: 0 0.9rem;
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
   }
 }
 
@@ -619,30 +681,16 @@
 
 @media (max-width: 430px) {
   .headbar .brand {
-    font-size: 1rem;
-  }
-
-  .opening-copy .actions {
-    gap: 0.75rem;
-  }
-
-  .opening-copy .btn {
-    font-size: 0.89rem;
-    padding-inline: 0.95rem;
-  }
-
-  .opening-copy .play {
-    font-size: 0.9rem;
-    gap: 6px;
+    font-size: 0.96rem;
   }
 
   .morph {
     flex-basis: 96%;
-    height: 475px;
+    height: 500px;
   }
 
   .morph.is-open .cover {
-    inset: 1rem 1rem calc(100% - 98px) calc(100% - 92px);
+    inset: 1rem 1rem calc(100% - 96px) calc(100% - 90px);
   }
 
   .morph.is-open .card-text h3 {
@@ -659,73 +707,36 @@
   }
 }
 
-@media (max-width: 400px) {
-  .actions .btn {
-    font-size: 0.885rem;
-    padding-inline: 0.92rem;
-  }
-
-  .actions .ico {
-    width: 17px;
-  }
-
-  .btn {
-    padding-inline: 1em;
-  }
-}
-
 @media (max-width: 370px) {
   .headbar .brand {
-    font-size: 0.9rem;
+    font-size: 0.88rem;
   }
 
   .headbar .brand img {
-    width: 31px;
-    height: 31px;
+    width: 30px;
+    height: 30px;
   }
 
-  .headbar .head-apply {
+  .head-apply {
     padding-inline: 0.6rem;
-    font-size: 0.82rem;
+    font-size: 0.8rem;
   }
 
-  .headbar .menu {
-    width: 44px;
-  }
-}
-
-@media (max-width: 360px) {
   .opening-copy .actions {
-    gap: 8px;
+    gap: 0.5rem;
+  }
+
+  .opening-copy .btn {
+    padding-inline: 0.85rem;
+    font-size: 0.85rem;
   }
 
   .opening-copy .play {
     font-size: 0.84rem;
-  }
-
-  .opening-copy .btn {
-    font-size: 0.86rem;
-  }
-}
-
-@media (max-width: 350px) {
-  .head-apply {
-    padding-inline: 0.55rem;
+    gap: 0.35rem;
   }
 
   .section-title h2 {
-    font-size: 1.78rem;
-  }
-
-  .opening-copy .btn {
-    padding-inline: 0.7rem;
-  }
-
-  .morph {
-    height: 490px;
-  }
-
-  .morph.is-open .card-text > p {
-    max-width: 66%;
+    font-size: 1.72rem;
   }
 }

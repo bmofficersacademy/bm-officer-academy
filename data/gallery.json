@@ -1,0 +1,154 @@
+{
+  "categories": [
+    { "id": "all", "label": "All Media" },
+    { "id": "classroom", "label": "Classroom Training" },
+    { "id": "drill", "label": "Physical & Drill" },
+    { "id": "campus", "label": "Campus & Assembly" },
+    { "id": "activities", "label": "Sports & Groups" },
+    { "id": "visits", "label": "Educational Visits" }
+  ],
+  "photos": [
+    {
+      "id": "assembly-leader",
+      "category": "campus",
+      "title": "Leading the assembly",
+      "caption": "Leading the assembly",
+      "description": "A student addresses a morning assembly from a raised platform facing rows of learners across the lawn.",
+      "alt": "A student leads a morning assembly from a raised platform",
+      "width": 1600,
+      "height": 1200,
+      "aspect": "4/3"
+    },
+    {
+      "id": "courtyard-salute",
+      "category": "drill",
+      "title": "Courtyard drill",
+      "caption": "Courtyard drill",
+      "description": "Cadets salute in formation during an outdoor drill session supervised by an instructor.",
+      "alt": "Cadets salute in formation in a courtyard",
+      "width": 1600,
+      "height": 1200,
+      "aspect": "4/3"
+    },
+    {
+      "id": "classroom-lesson",
+      "category": "classroom",
+      "title": "A classroom lesson",
+      "caption": "A classroom lesson",
+      "description": "Cadets seated at classroom desks listening closely to an instructor during a study session.",
+      "alt": "Cadets in green berets listening to an instructor in class",
+      "width": 1600,
+      "height": 1200,
+      "aspect": "4/3"
+    },
+    {
+      "id": "classroom-aisle",
+      "category": "classroom",
+      "title": "In the classroom",
+      "caption": "In the classroom",
+      "description": "An instructor stands in the centre aisle guiding a full classroom of focused learners.",
+      "alt": "An instructor in the centre aisle with students at their desks",
+      "width": 1600,
+      "height": 1200,
+      "aspect": "4/3"
+    },
+    {
+      "id": "note-taking",
+      "category": "classroom",
+      "title": "Focused study",
+      "caption": "Focused study",
+      "description": "Students taking notes in their own words during an intensive classroom revision session.",
+      "alt": "Students take notes during a classroom session",
+      "width": 1600,
+      "height": 901,
+      "aspect": "16/9"
+    },
+    {
+      "id": "outdoor-study",
+      "category": "classroom",
+      "title": "Outdoor written practice",
+      "caption": "Outdoor written practice",
+      "description": "Learners seated on the lawn outdoors practising written test questions under the trees.",
+      "alt": "Students writing outdoors under the trees",
+      "width": 1600,
+      "height": 720,
+      "aspect": "16/9"
+    },
+    {
+      "id": "field-briefing",
+      "category": "drill",
+      "title": "A lesson on the field",
+      "caption": "A lesson on the field",
+      "description": "Students seated on the grass listen attentively to an outdoor briefing by an instructor.",
+      "alt": "Students seated on the grass listen to an outdoor briefing",
+      "width": 1600,
+      "height": 1200,
+      "aspect": "4/3"
+    },
+    {
+      "id": "morning-formation",
+      "category": "campus",
+      "title": "Morning assembly",
+      "caption": "Morning assembly",
+      "description": "Wide view of a disciplined morning assembly bringing students together before lessons begin.",
+      "alt": "Wide view of a morning assembly on the school grounds",
+      "width": 1600,
+      "height": 1200,
+      "aspect": "4/3"
+    },
+    {
+      "id": "school-grounds",
+      "category": "campus",
+      "title": "School grounds",
+      "caption": "School grounds",
+      "description": "Students lined up in rows on the lawn beside a three-storey school building.",
+      "alt": "Students lined up on the lawn beside their school building",
+      "width": 1600,
+      "height": 1200,
+      "aspect": "4/3"
+    },
+    {
+      "id": "team-sports",
+      "category": "activities",
+      "title": "Team spirit",
+      "caption": "Team spirit",
+      "description": "A sports team gathers together on the playing field alongside their coach.",
+      "alt": "A sports team gathers on the playing field",
+      "width": 1600,
+      "height": 728,
+      "aspect": "16/9"
+    },
+    {
+      "id": "cadet-group",
+      "category": "activities",
+      "title": "Together after training",
+      "caption": "Together after training",
+      "description": "Cadets seated together on the steps outside a building with instructors following training.",
+      "alt": "Cadets seated together on the steps outside a building",
+      "width": 1600,
+      "height": 739,
+      "aspect": "16/9"
+    },
+    {
+      "id": "aviation-visit",
+      "category": "visits",
+      "title": "An aviation visit",
+      "caption": "An aviation visit",
+      "description": "A student group standing beside a training aircraft during an educational visit. (Shown for visit exposure only; does not imply institutional partnership.)",
+      "alt": "A student group beside a training aircraft on a visit",
+      "width": 1280,
+      "height": 960,
+      "aspect": "4/3"
+    }
+  ],
+  "video": {
+    "id": "training",
+    "title": "Marching in step",
+    "duration": "00:15",
+    "description": "A 15-second silent clip showing flag bearers leading an outdoor procession as students march in formation.",
+    "src": "/assets/videos/training.mp4",
+    "poster": "/assets/images/courtyard-salute.webp",
+    "alt": "Students carry the Indian flag and march in formation during an outdoor parade"
+  },
+  "consentNote": "Selected photographs and video are retained from the supplied academy archive. Participant permissions, including guardian consent for minors, should be confirmed prior to public launch."
+}

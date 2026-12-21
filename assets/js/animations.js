@@ -7,10 +7,10 @@
 import { $, $$, isQuiet, lessMotion, narrow } from './accessibility.js';
 
 export function reveal(el, delay = 0) {
-  if (!el || lessMotion.matches || !el.animate) return;
+  if (!el || isQuiet() || !el.animate) return;
   el.animate(
     [
-      { opacity: 0, transform: 'translateY(16px)' },
+      { opacity: 0, transform: 'translateY(18px)' },
       { opacity: 1, transform: 'none' },
     ],
     {
@@ -36,7 +36,7 @@ export function watch(el, onView, once = false) {
         if (entry.isIntersecting && once) observer.unobserve(el);
       });
     },
-    { threshold: 0.03 },
+    { threshold: 0.05 },
   );
 
   observer.observe(el);
@@ -79,9 +79,9 @@ export function initAnimations() {
   if (road) {
     watch(
       road,
-      () => {
-        if (isQuiet()) return;
-        $$('.road > div').forEach((el, index) => reveal(el, 140 * index));
+      (visible) => {
+        if (!visible || isQuiet()) return;
+        $$('.road > div').forEach((el, index) => reveal(el, 130 * index));
       },
       true,
     );
@@ -91,8 +91,8 @@ export function initAnimations() {
   if (manifesto) {
     watch(
       manifesto,
-      () => {
-        if (isQuiet()) return;
+      (visible) => {
+        if (!visible || isQuiet()) return;
         const word = $('.editorial > span');
         if (word) {
           word.textContent = '';
@@ -107,7 +107,7 @@ export function initAnimations() {
             });
           });
         }
-        reveal($('.manifesto h2'), 190);
+        reveal($('.manifesto h2'), 180);
       },
       true,
     );
@@ -127,11 +127,31 @@ export function initAnimations() {
     });
   }
 
-  $$('[data-reveal]').forEach((el) =>
-    watch(el, (visible) => {
-      if (visible) reveal(el);
-    }, true),
-  );
+  // Standalone reveal items (not inside a reveal group)
+  $$('[data-reveal]').forEach((el) => {
+    if (el.closest('[data-reveal-group]')) return;
+    watch(
+      el,
+      (visible) => {
+        if (visible) reveal(el);
+      },
+      true,
+    );
+  });
+
+  // Staggered group reveals
+  $$('[data-reveal-group]').forEach((group) => {
+    watch(
+      group,
+      (visible) => {
+        if (!visible || lessMotion.matches) return;
+        Array.from(group.children).forEach((child, idx) => {
+          if (!child.hidden) reveal(child, Math.min(idx * 65, 390));
+        });
+      },
+      true,
+    );
+  });
 
   $$('[data-motion]').forEach((el) =>
     watch(el, (visible) => el.classList.toggle('in-view', visible)),

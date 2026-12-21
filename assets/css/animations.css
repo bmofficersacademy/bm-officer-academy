@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Animations — Keyframes, view-triggered motion, and reduced-motion guards
+   Animations — Keyframes, view-triggered motion, transitions & reduced-motion
    ========================================================================== */
 
 @keyframes bob {
@@ -26,13 +26,84 @@
   }
 }
 
+@keyframes sparkPulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.16);
+  }
+}
+
+@keyframes dropdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes softFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Orbit & Closing 3D Ring (Preserved Demo 03) */
 .in-view .tile,
 .in-view .tiles > div {
   animation-play-state: running;
 }
 
+.in-view .rings .spark {
+  animation: sparkPulse 4.6s ease-in-out infinite;
+}
+
+.in-view .rings .spark:nth-of-type(2) {
+  animation-delay: -1.4s;
+}
+
+.in-view .rings .spark:nth-of-type(3) {
+  animation-delay: -2.8s;
+}
+
 .journey.in-view path {
   animation: draw 2.5s var(--ease) both;
+}
+
+/* Dropdown menu animation */
+.nav-dropdown:not([hidden]) {
+  animation: dropdownIn 0.22s var(--ease) both;
+}
+
+/* Filter item transition */
+.is-entering {
+  animation: softFadeUp 0.32s var(--ease) both;
+}
+
+/* Age calculator summary & rules transition */
+.calc-summary:not([hidden]) {
+  animation: softFadeUp 0.38s var(--ease) both;
+}
+
+/* Dialog lightbox reveal */
+dialog[open] {
+  animation: softFadeUp 0.26s var(--ease) both;
+}
+
+/* Progressive disclosure smooth reveal for details */
+details[open] > p {
+  animation: softFadeUp 0.28s var(--ease) both;
 }
 
 body.paused *,
@@ -55,5 +126,9 @@ body.still * {
 
   .tiles > div {
     transform: rotateX(-8deg);
+  }
+
+  .scroll-progress {
+    display: none;
   }
 }

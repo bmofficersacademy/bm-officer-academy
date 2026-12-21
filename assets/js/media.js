@@ -1,5 +1,6 @@
 /**
  * Accessible modal viewer for photographs and the 15-second silent parade film.
+ * Uses root-relative `/assets/images/` paths so inner pages work identically.
  */
 import { $, $$, addSwipe } from './accessibility.js';
 
@@ -20,7 +21,7 @@ export function initMediaViewer() {
     const item = items[current];
     const picture = new Image();
     picture.alt = item.alt;
-    picture.src = `assets/images/${item.image}.webp`;
+    picture.src = `/assets/images/${item.image}.webp`;
     picture.decoding = 'async';
     stage.replaceChildren(picture);
     caption.textContent = item.caption;
@@ -36,10 +37,15 @@ export function initMediaViewer() {
 
   const collectFromButton = (button) => {
     const scope = button.closest('section') || document;
-    const unique = (root) =>
+    const visibleButtons = $$('[data-image]', scope).filter((btn) => {
+      const host = btn.closest('[data-filter-item]');
+      return !host || !host.hidden;
+    });
+
+    const unique = (buttons) =>
       Array.from(
         new Map(
-          $$('[data-image]', root).map((btn) => [
+          buttons.map((btn) => [
             btn.dataset.image,
             {
               image: btn.dataset.image,
@@ -50,8 +56,8 @@ export function initMediaViewer() {
         ).values(),
       );
 
-    let group = unique(scope);
-    if (group.length < 2) group = unique(document);
+    let group = unique(visibleButtons);
+    if (group.length < 2) group = unique($$('[data-image]', document));
     const index = Math.max(
       0,
       group.findIndex((item) => item.image === button.dataset.image),

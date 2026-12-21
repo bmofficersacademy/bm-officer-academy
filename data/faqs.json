@@ -1,0 +1,74 @@
+[
+  {
+    "id": "general",
+    "label": "General",
+    "items": [
+      {
+        "q": "Which program suits my current studies?",
+        "a": "Ask about RMS or Sainik School if you are preparing for a school entrance exam (Class 6 or Class 9). For a defence career after Class 12, explore NDA. Graduates can ask about CDS. For Classes 6–12 combined study, ask about Schooling + Defence Coaching."
+      },
+      {
+        "q": "Is BM Officers Academy publishing verified branch addresses online?",
+        "a": "Not yet. Exact street addresses, city branch openings and visiting hours are shared directly by admissions staff once confirmed for your selected programme. Please call +91 8679643130 or message on WhatsApp before travelling."
+      },
+      {
+        "q": "Are selection counts, fees or testimonials published on this website?",
+        "a": "No unverified numbers, rankings, fees or reviews are published. Approved fee sheets, batch start dates and verified academy updates are shared directly during your enquiry consultation."
+      }
+    ]
+  },
+  {
+    "id": "programs",
+    "label": "Programs & Schooling",
+    "items": [
+      {
+        "q": "Can my child combine school and defence coaching?",
+        "a": "Yes, our Schooling + Defence Coaching enquiry covers Classes 6–12 for session 2027–2028. Mention your child’s current class and ask how the academic timetable and outdoor routines align."
+      },
+      {
+        "q": "Can I ask about SSB interview and medical examination guidance?",
+        "a": "Yes. Choose NDA or CDS in the enquiry form and mention written prep, SSB interview readiness or medical exam guidance. Note that official medical fitness is decided solely by authorised Armed Forces medical boards."
+      },
+      {
+        "q": "Do you currently advertise hostel, scholarship or online coaching plans?",
+        "a": "We only publish facilities and programmes that are formally confirmed by the academy. Ask admissions staff directly if you need to check residential arrangements or any other optional services for 2027–2028."
+      }
+    ]
+  },
+  {
+    "id": "eligibility",
+    "label": "Eligibility & Exams",
+    "items": [
+      {
+        "q": "Does using the Age Calculator guarantee my exam eligibility?",
+        "a": "No. The Age Calculator only checks your date of birth against configured official DOB windows. Full eligibility also depends on educational qualifications, subjects (such as PCM for NDA Air Force/Navy), gender/marital rules, nationality and medical standards."
+      },
+      {
+        "q": "Can girls apply for NDA, CDS (OTA), Sainik School and RMS?",
+        "a": "Yes — unmarried female candidates can apply for NDA & NA and CDS (OTA), and girls are eligible for Sainik School (AISSEE) and RMS CET subject to current seat/vacancy rules. Always verify exact clauses in the latest official PDF notification."
+      },
+      {
+        "q": "Where can I check official exam notifications and deadlines?",
+        "a": "Visit our Defence Notifications page or go directly to official portals: upsc.gov.in (NDA & CDS), exams.nta.nic.in/sainik-school-society (AISSEE) and rashtriyamilitaryschools.edu.in (RMS)."
+      }
+    ]
+  },
+  {
+    "id": "admissions",
+    "label": "Admissions & Enquiries",
+    "items": [
+      {
+        "q": "Does submitting the admission enquiry form reserve a seat?",
+        "a": "No. Submitting the form validates your details and opens a prefilled WhatsApp draft to +91 9458376581. Review your message and tap Send to start a conversation with the admissions desk."
+      },
+      {
+        "q": "Does this website store my personal details or phone number?",
+        "a": "No. The form runs entirely in your browser and transfers details only when you choose to open and send the WhatsApp draft. We do not ask for identity documents (such as Aadhaar or passports) on any public form."
+      },
+      {
+        "q": "How do I check current batch dates and fee details?",
+        "a": "Call +91 8679643130, email bmofficersacademy@gmail.com or submit an enquiry specifying your chosen course so the admissions team can send the confirmed schedule and fee structure in writing."
+      }
+    ]
+  }
+]

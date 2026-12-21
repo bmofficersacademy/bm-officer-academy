@@ -1,7 +1,7 @@
 {
   "name": "BM Officers Academy",
   "short_name": "BM Officers",
-  "description": "Defence training and career preparation at BM Officers Academy. Explore NDA, CDS, RMS, Sainik School and schooling with defence coaching.",
+  "description": "Defence education and entrance preparation at BM Officers Academy: NDA, CDS, RMS, Sainik School and Schooling + Defence Coaching (Classes 6–12).",
   "lang": "en-IN",
   "start_url": "/",
   "scope": "/",
@@ -10,7 +10,7 @@
   "theme_color": "#233f35",
   "icons": [
     {
-      "src": "assets/icons/officer-experience.svg",
+      "src": "/assets/icons/officer-experience.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
