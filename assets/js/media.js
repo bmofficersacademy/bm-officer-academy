@@ -69,6 +69,22 @@ export function initMediaViewer() {
     button.addEventListener('click', () => collectFromButton(button));
   });
 
+  // Standalone portrait lightbox (e.g., About Us leadership & faculty)
+  $$('[data-person-img]').forEach((button) => {
+    if (button.closest('[data-team-carousel]')) return;
+    button.addEventListener('click', () => {
+      trigger = button;
+      const img = new Image();
+      img.src = button.dataset.personImg;
+      img.alt = button.dataset.personAlt || `${button.dataset.personName || ''} — ${button.dataset.personRole || ''}`;
+      img.decoding = 'async';
+      stage.replaceChildren(img);
+      caption.textContent = button.dataset.personCaption || `${button.dataset.personName || ''} · ${button.dataset.personRole || ''}`;
+      if (viewControls) viewControls.hidden = true;
+      viewer.showModal();
+    });
+  });
+
   const movieTemplate = $('#movie');
   if (movieTemplate) {
     $$('[data-film]').forEach((button) => {

@@ -1,0 +1,685 @@
+/* ==========================================================================
+   Leadership, Management & Faculty — Homepage Carousel & About Us Showcase
+   Matches approved Demo 03 palette, typography and restrained motion.
+   ========================================================================== */
+
+/* Shared Portrait Frame */
+.team-portrait-frame {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: linear-gradient(180deg, #eef1ec 0%, #dde4dc 100%);
+  border-radius: 12px 12px 0 0;
+}
+
+.team-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--obj-pos, 50% 14%);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.team-portrait-btn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  width: 100%;
+  display: block;
+  text-align: left;
+  cursor: pointer;
+}
+
+.team-portrait-btn:hover img,
+.team-portrait-btn:focus-visible img,
+.team-card:hover .team-portrait-frame img,
+.exec-card:hover .team-portrait-frame img {
+  transform: scale(1.06);
+}
+
+.team-role-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  margin-bottom: 0.38rem;
+}
+
+.team-role-tag::before {
+  content: "";
+  width: 14px;
+  height: 1px;
+  background: var(--gold);
+  flex-shrink: 0;
+  transition: width 0.45s var(--ease);
+}
+
+/* ==========================================================================
+   Homepage — Animated Leadership & Faculty Carousel
+   ========================================================================== */
+.team-section {
+  background: linear-gradient(180deg, #f6f5ee 0%, #edf2ea 100%);
+  border-top: 1px solid #233f3518;
+  overflow: hidden;
+}
+
+.team-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  margin-bottom: 2.2rem;
+  flex-wrap: wrap;
+}
+
+.team-head-copy {
+  max-width: 42rem;
+}
+
+.team-head-copy p:not(.eyebrow) {
+  font-size: clamp(0.98rem, 1.25vw, 1.1rem);
+  margin-top: 0.75rem;
+}
+
+.team-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.team-autoplay-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #ffffffd6;
+  color: var(--title);
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.team-autoplay-btn:hover {
+  border-color: var(--title);
+  background: var(--title);
+  color: #ffffff;
+}
+
+.team-autoplay-btn .ico {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.team-autoplay-btn .ico-play,
+.team-autoplay-btn[aria-pressed="true"] .ico-pause {
+  display: none;
+}
+
+.team-autoplay-btn[aria-pressed="true"] .ico-play {
+  display: inline-block;
+}
+
+.team-carousel {
+  position: relative;
+  --slides-per-view: 4;
+  --slide-gap: 22px;
+  --autoplay-ms: 4000ms;
+}
+
+.team-viewport {
+  overflow: hidden;
+  margin-inline: -10px;
+  padding: 18px 10px 26px;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+}
+
+.team-viewport.is-dragging {
+  cursor: grabbing;
+}
+
+.team-track {
+  display: flex;
+  gap: var(--slide-gap);
+  will-change: transform;
+  transition: transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.team-track.no-transition {
+  transition: none !important;
+}
+
+.team-slide {
+  flex: 0 0 calc((100% - (var(--slides-per-view) - 1) * var(--slide-gap)) / var(--slides-per-view));
+  min-width: 0;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s var(--ease);
+}
+
+.team-card {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px #1727200e;
+  transform: scale(0.965);
+  opacity: 0.92;
+  transition:
+    transform 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.5s var(--ease),
+    border-color 0.4s var(--ease),
+    opacity 0.5s var(--ease);
+}
+
+.team-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--title), var(--gold));
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 2;
+}
+
+.team-slide.is-active .team-card {
+  border-color: var(--gold);
+  box-shadow: 0 22px 46px #17272024;
+  transform: translateY(-10px) scale(1.03);
+  opacity: 1;
+}
+
+.team-slide.is-active .team-card::before {
+  transform: scaleX(1);
+}
+
+.team-slide.is-active .team-portrait-frame img {
+  transform: scale(1.03);
+}
+
+.team-slide.is-active .team-role-tag::before {
+  width: 24px;
+}
+
+.team-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: var(--gold);
+  box-shadow: 0 18px 38px #1727201e;
+  opacity: 1;
+}
+
+.team-card-body {
+  padding: 1.15rem 1.2rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.team-card-body h3 {
+  font-size: 1.18rem;
+  line-height: 1.25;
+  color: var(--title);
+  letter-spacing: -0.025em;
+  transition: transform 0.45s var(--ease), color 0.3s;
+}
+
+.team-card-body .team-designation {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin-top: 0.28rem;
+  line-height: 1.4;
+  transition: opacity 0.45s var(--ease), transform 0.45s var(--ease);
+}
+
+.team-slide.is-active .team-card-body h3,
+.team-slide.is-active .team-card-body .team-designation {
+  animation: teamTextLift 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.team-slide.is-active .team-card-body .team-designation {
+  animation-delay: 0.06s;
+}
+
+@keyframes teamTextLift {
+  from {
+    opacity: 0.45;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Carousel Bottom Controls + Live Autoplay Progress Dot */
+.team-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  margin-top: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.team-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.team-dot {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  border: 0;
+  padding: 0;
+  background: #b7c4b8;
+  overflow: hidden;
+  cursor: pointer;
+  transition: width 0.35s var(--ease), background 0.25s;
+}
+
+.team-dot[aria-current="true"] {
+  width: 40px;
+  background: #cdd7cd;
+}
+
+.team-dot[aria-current="true"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--title), var(--gold));
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.team-carousel.is-playing .team-dot[aria-current="true"]::after {
+  animation: dotProgress var(--autoplay-ms, 4000ms) linear forwards;
+}
+
+.team-carousel:not(.is-playing) .team-dot[aria-current="true"]::after {
+  transform: scaleX(1);
+}
+
+@keyframes dotProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.team-dot:hover {
+  background: var(--gold-ink);
+}
+
+/* Staggered card entrance when scrolled into view */
+.team-carousel.in-view .team-slide {
+  animation: teamSlideEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes teamSlideEnter {
+  from {
+    opacity: 0;
+    translate: 0 22px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* ==========================================================================
+   About Us Page — Complete Leadership, Management & Faculty Showcase
+   ========================================================================== */
+.about-team-section {
+  background: linear-gradient(180deg, #edf2ea 0%, #f6f5ee 100%);
+  border-block: 1px solid #233f3518;
+}
+
+.team-group-block + .team-group-block {
+  margin-top: clamp(2.8rem, 5vw, 4.2rem);
+  padding-top: clamp(2.2rem, 4vw, 3.2rem);
+  border-top: 1px solid #233f351f;
+}
+
+.team-group-head {
+  margin-bottom: 1.75rem;
+  max-width: 38rem;
+}
+
+.team-group-head h3 {
+  font-size: clamp(1.45rem, 2.3vw, 1.95rem);
+  color: var(--title);
+}
+
+.team-group-head p {
+  font-size: 0.96rem;
+  margin-top: 0.4rem;
+}
+
+/* Executive Two-Column Prominent Row (Chairperson & Director General) */
+.exec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+  align-items: stretch;
+}
+
+.exec-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 14px 36px #17272012;
+  transition: transform 0.35s var(--ease), border-color 0.35s, box-shadow 0.35s;
+}
+
+.exec-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: 0 20px 44px #1727201a;
+}
+
+.exec-media-wrap {
+  position: relative;
+  background: #eaeee9;
+}
+
+.exec-media-wrap .team-portrait-frame {
+  aspect-ratio: 4 / 3;
+  border-radius: 0;
+}
+
+.exec-card-body {
+  padding: 1.5rem 1.6rem 1.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.exec-card-body h4 {
+  font-family: var(--head), Arial, sans-serif;
+  font-size: clamp(1.38rem, 2vw, 1.7rem);
+  letter-spacing: -0.03em;
+  color: var(--title);
+  margin: 0;
+}
+
+.exec-card-body .team-designation {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Secondary Office Inset for Capt. Arun Chauhan (same profile, not duplicated) */
+.exec-secondary-inset {
+  margin-top: 1.1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid #233f351a;
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 0.95rem;
+  align-items: center;
+}
+
+.exec-secondary-thumb {
+  display: block;
+  width: 112px;
+  aspect-ratio: 4 / 5;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #e5e8e1;
+  background: #e9ece7;
+}
+
+.exec-secondary-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 42%;
+  transition: transform 0.55s var(--ease);
+}
+
+.exec-secondary-thumb:hover img {
+  transform: scale(1.06);
+}
+
+.exec-secondary-meta span {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-ink);
+}
+
+.exec-secondary-meta p {
+  font-size: 0.89rem;
+  margin-top: 0.2rem;
+  line-height: 1.45;
+}
+
+/* Balance Chairperson & Director General portrait heights symmetrically */
+.exec-card.is-chairperson .exec-media-wrap .team-portrait-frame,
+.exec-card.is-dg .exec-media-wrap .team-portrait-frame {
+  aspect-ratio: 4 / 3;
+}
+
+/* Three-Column Directors & Faculty Grids */
+.team-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.team-grid-3 .team-card {
+  transform: none;
+  opacity: 1;
+}
+
+.team-grid-3 .team-card-body h4 {
+  font-family: var(--head), Arial, sans-serif;
+  font-size: 1.24rem;
+  letter-spacing: -0.025em;
+  color: var(--title);
+  margin: 0;
+}
+
+.team-grid-3 .team-portrait-frame {
+  aspect-ratio: 4 / 5;
+}
+
+/* Management Feature Band (Vishal Yadav — balanced horizontal card) */
+.management-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  max-width: 780px;
+  box-shadow: 0 12px 30px #17272010;
+  transition: transform 0.3s var(--ease), border-color 0.3s, box-shadow 0.3s;
+}
+
+.management-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  box-shadow: 0 16px 36px #17272018;
+}
+
+.management-card .team-portrait-frame {
+  aspect-ratio: 4 / 5;
+  border-radius: 0;
+}
+
+.management-card-body {
+  padding: clamp(1.35rem, 3vw, 2.2rem);
+}
+
+.management-card-body h4 {
+  font-family: var(--head), Arial, sans-serif;
+  font-size: clamp(1.35rem, 2vw, 1.68rem);
+  letter-spacing: -0.03em;
+  color: var(--title);
+  margin: 0;
+}
+
+.management-card-body .team-designation {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-top: 0.25rem;
+}
+
+.management-card-body p.mgmt-note {
+  margin-top: 0.75rem;
+  font-size: 0.94rem;
+}
+
+/* Image Mask Reveal Animation on Scroll */
+[data-mask-reveal] {
+  clip-path: inset(0 0 0 0 round 12px);
+}
+
+.in-view [data-mask-reveal] {
+  animation: portraitMaskReveal 0.85s var(--ease) both;
+}
+
+@keyframes portraitMaskReveal {
+  from {
+    opacity: 0.15;
+    clip-path: inset(8% 0 0 0 round 12px);
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0 round 12px);
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (320px → 1920px)
+   ========================================================================== */
+@media (max-width: 1279px) {
+  .team-carousel {
+    --slides-per-view: 3;
+  }
+}
+
+@media (max-width: 1023px) {
+  .team-carousel {
+    --slides-per-view: 2;
+  }
+
+  .exec-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .team-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .team-carousel {
+    --slides-per-view: 1.15;
+    --slide-gap: 14px;
+  }
+
+  .team-viewport {
+    padding-bottom: 14px;
+  }
+
+  .team-slide.is-active .team-card {
+    transform: translateY(-4px) scale(1);
+  }
+
+  .team-card {
+    transform: scale(0.98);
+  }
+
+  .team-head {
+    align-items: flex-start;
+  }
+
+  .exec-grid,
+  .team-grid-3,
+  .management-card {
+    grid-template-columns: 1fr;
+  }
+
+  .management-card {
+    max-width: 100%;
+  }
+
+  .management-card .team-portrait-frame {
+    aspect-ratio: 4 / 5;
+  }
+
+  .exec-secondary-inset {
+    grid-template-columns: 92px 1fr;
+  }
+
+  .exec-secondary-thumb {
+    width: 92px;
+  }
+}
+
+@media (max-width: 400px) {
+  .team-carousel {
+    --slides-per-view: 1.08;
+    --slide-gap: 12px;
+  }
+
+  .team-card-body {
+    padding: 1rem 1rem 1.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-track,
+  .team-slide,
+  .team-card,
+  .team-portrait-frame img,
+  .team-dot {
+    transition: none !important;
+  }
+
+  .in-view [data-mask-reveal],
+  .team-carousel.is-playing .team-dot[aria-current="true"]::after,
+  .team-carousel.in-view .team-slide,
+  .team-slide.is-active .team-card-body h3,
+  .team-slide.is-active .team-card-body .team-designation {
+    animation: none !important;
+  }
+}

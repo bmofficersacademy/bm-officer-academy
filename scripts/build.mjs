@@ -143,6 +143,7 @@ function build() {
   const notifications = readJson('data/notifications.json');
   const blogs = readJson('data/blogs.json');
   const faqs = readJson('data/faqs.json');
+  const team = readJson('data/team.json');
 
   // Clean dist/ fresh
   fs.rmSync(distDir, { recursive: true, force: true });
@@ -155,8 +156,8 @@ function build() {
   }
 
   const routes = [
-    { out: 'index.html', url: '/', priority: '1.0', changefreq: 'weekly', index: true, html: buildHomePage({ academy, courses, gallery, faqs, blogs }) },
-    { out: 'about/index.html', url: '/about/', priority: '0.8', index: true, html: buildAboutPage({ academy, courses, gallery }) },
+    { out: 'index.html', url: '/', priority: '1.0', changefreq: 'weekly', index: true, html: buildHomePage({ academy, courses, gallery, faqs, blogs, team }) },
+    { out: 'about/index.html', url: '/about/', priority: '0.8', index: true, html: buildAboutPage({ academy, courses, gallery, team }) },
     { out: 'courses/index.html', url: '/courses/', priority: '0.9', changefreq: 'weekly', index: true, html: buildCoursesHubPage({ academy, courses, gallery }) },
     { out: 'facilities/index.html', url: '/facilities/', priority: '0.7', index: true, html: buildFacilitiesPage({ academy, courses, gallery }) },
     { out: 'gallery/index.html', url: '/gallery/', priority: '0.7', index: true, html: buildGalleryPage({ academy, courses, gallery }) },
@@ -330,7 +331,7 @@ function build() {
   fs.copyFileSync(path.join(rootDir, 'site.webmanifest'), path.join(distDir, 'site.webmanifest'));
 
   // Copy immutable assets verbatim
-  for (const folder of ['fonts', 'icons', 'images', 'videos']) {
+  for (const folder of ['fonts', 'icons', 'images', 'people', 'videos']) {
     copyDir(path.join(rootDir, 'assets', folder), path.join(distDir, 'assets', folder));
   }
 

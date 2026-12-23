@@ -11,10 +11,12 @@ import { initInteractions } from './interactions.js';
 import { initMediaViewer } from './media.js';
 import { initNavigation } from './navigation.js';
 import { initNotifications } from './notifications.js';
+import { initTeamCarousel } from './team-carousel.js';
 
 initNavigation();
 const viewerApi = initMediaViewer();
 initInteractions(viewerApi);
+initTeamCarousel();
 initFilters();
 initAgeCalculator();
 initNotifications();

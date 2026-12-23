@@ -5,7 +5,7 @@
 import { ICONS, esc } from './icons.mjs';
 import { renderEnquiryForm, wrapDocument } from './partials.mjs';
 
-export function buildHomePage({ academy, courses, gallery, faqs, blogs }) {
+export function buildHomePage({ academy, courses, gallery, faqs, blogs, team }) {
   const courseCards = courses
     .map(
       (c, i) => `        <article class="morph">
@@ -78,6 +78,27 @@ export function buildHomePage({ academy, courses, gallery, faqs, blogs }) {
           </div>
         </article>`,
     )
+    .join('\n');
+
+  const teamSlidesHtml = [...(team?.members || [])]
+    .sort((a, b) => a.order - b.order)
+    .map((m) => {
+      const imgUrl = encodeURI(`/assets/people/${m.primaryImage}`);
+      return `            <div class="team-slide" role="group" aria-roledescription="slide" aria-label="${esc(m.name)} — ${esc(m.designation)}">
+              <article class="team-card">
+                <button type="button" class="team-portrait-btn" data-person-img="${esc(imgUrl)}" data-person-name="${esc(m.name)}" data-person-role="${esc(m.designation)}" aria-label="View portrait of ${esc(m.name)}, ${esc(m.designation)}">
+                  <span class="team-portrait-frame" style="--obj-pos: ${esc(m.objectPosition)}">
+                    <img src="${esc(imgUrl)}" alt="${esc(m.alt)}" width="${esc(m.width)}" height="${esc(m.height)}" loading="lazy" decoding="async">
+                  </span>
+                </button>
+                <div class="team-card-body">
+                  <span class="team-role-tag">${esc(m.categoryLabel)}</span>
+                  <h3>${esc(m.name)}</h3>
+                  <p class="team-designation">${esc(m.designation)}</p>
+                </div>
+              </article>
+            </div>`;
+    })
     .join('\n');
 
   const mainHtml = `    <!-- Hero / Opening Orbit (Approved Demo 03) -->
@@ -207,6 +228,44 @@ ${courseCards}
         </div>
         <div class="pillars-grid" data-reveal-group>
 ${whyCards}
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership, Management & Faculty Carousel -->
+    <section class="team-section pad" id="leaders" aria-labelledby="team-heading" data-motion>
+      <div class="wrap">
+        <div class="team-head" data-reveal>
+          <div class="team-head-copy">
+            <p class="eyebrow">Leadership &amp; Faculty</p>
+            <h2 id="team-heading">${esc(team?.sectionTitleHome || 'Meet the Leaders Behind Your Journey')}</h2>
+            <p>${esc(team?.sectionSubtitleHome || '')}</p>
+          </div>
+          <div class="team-head-actions">
+            <a class="btn secondary" href="/about/#our-team">View Our Team ${ICONS.arrowRight}</a>
+          </div>
+        </div>
+
+        <div class="team-carousel" data-team-carousel role="region" aria-roledescription="carousel" aria-label="Academy leadership, management and faculty">
+          <div class="team-viewport">
+            <div class="team-track">
+${teamSlidesHtml}
+            </div>
+          </div>
+
+          <div class="team-foot">
+            <div class="team-dots" aria-label="Choose team member"></div>
+            <div class="controls">
+              <button type="button" class="team-autoplay-btn" aria-pressed="false" aria-label="Pause team carousel">
+                <span class="ico-pause">${ICONS.pause}</span>
+                <span class="ico-play">${ICONS.play}</span>
+                <span class="autoplay-label">Pause</span>
+              </button>
+              <button type="button" class="iconbtn team-prev" aria-label="Previous team member">${ICONS.chevronLeft}</button>
+              <button type="button" class="iconbtn team-next" aria-label="Next team member">${ICONS.chevronRight}</button>
+            </div>
+          </div>
+          <p class="sr-only team-live-status" aria-live="polite"></p>
         </div>
       </div>
     </section>

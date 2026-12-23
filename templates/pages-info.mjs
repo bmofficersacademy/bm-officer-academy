@@ -4,7 +4,7 @@
 import { ICONS, esc } from './icons.mjs';
 import { renderBreadcrumbs, renderEnquiryForm, renderPageHero, wrapDocument } from './partials.mjs';
 
-export function buildAboutPage({ academy, courses, gallery }) {
+export function buildAboutPage({ academy, courses, gallery, team }) {
   const bc = renderBreadcrumbs(
     [
       { name: 'Home', url: '/' },
@@ -12,6 +12,83 @@ export function buildAboutPage({ academy, courses, gallery }) {
     ],
     academy,
   );
+
+  const members = [...(team?.members || [])].sort((a, b) => a.order - b.order);
+  const executives = members.filter((m) => m.tier === 'executive');
+  const directors = members.filter((m) => m.tier === 'director');
+  const managers = members.filter((m) => m.tier === 'management');
+  const faculty = members.filter((m) => m.tier === 'faculty');
+
+  const execCardsHtml = executives
+    .map((m) => {
+      const imgUrl = encodeURI(`/assets/people/${m.primaryImage}`);
+      const isChair = m.id === 'suman-chaudhary';
+      const secondaryBlock = m.secondaryImage
+        ? `<div class="exec-secondary-inset">
+              <button type="button" class="exec-secondary-thumb team-portrait-btn" data-person-img="${esc(encodeURI(`/assets/people/${m.secondaryImage}`))}" data-person-name="${esc(m.name)}" data-person-role="${esc(m.secondaryCaption || m.designation)}" data-person-alt="${esc(m.secondaryAlt || m.alt)}" data-person-caption="${esc(m.name)} · ${esc(m.secondaryCaption || m.designation)}" aria-label="View ${esc(m.secondaryCaption || 'office photograph')} of ${esc(m.name)}">
+                <img src="${esc(encodeURI(`/assets/people/${m.secondaryImage}`))}" alt="${esc(m.secondaryAlt || m.alt)}" width="${esc(m.secondaryWidth || 736)}" height="${esc(m.secondaryHeight || 981)}" loading="lazy" decoding="async">
+              </button>
+              <div class="exec-secondary-meta">
+                <span>${esc(m.secondaryCaption || 'Office Photograph')}</span>
+                <p>Secondary view of ${esc(m.name)} seated at the academy office desk.</p>
+              </div>
+            </div>`
+        : '';
+
+      return `          <article class="exec-card ${isChair ? 'is-chairperson' : 'is-dg'}" data-reveal>
+            <div class="exec-media-wrap">
+              <button type="button" class="team-portrait-btn" data-person-img="${esc(imgUrl)}" data-person-name="${esc(m.name)}" data-person-role="${esc(m.designation)}" data-person-alt="${esc(m.alt)}" aria-label="Enlarge portrait of ${esc(m.name)}, ${esc(m.designation)}">
+                <span class="team-portrait-frame" data-mask-reveal style="--obj-pos: ${esc(m.aboutObjectPosition || m.objectPosition)}">
+                  <img src="${esc(imgUrl)}" alt="${esc(m.alt)}" width="${esc(m.width)}" height="${esc(m.height)}" loading="lazy" decoding="async">
+                </span>
+              </button>
+            </div>
+            <div class="exec-card-body">
+              <span class="team-role-tag">${esc(m.categoryLabel)}</span>
+              <h4>${esc(m.name)}</h4>
+              <p class="team-designation">${esc(m.designation)}</p>
+              ${secondaryBlock}
+            </div>
+          </article>`;
+    })
+    .join('\n');
+
+  const renderStandardCard = (m) => {
+    const imgUrl = encodeURI(`/assets/people/${m.primaryImage}`);
+    return `          <article class="team-card" data-reveal>
+            <button type="button" class="team-portrait-btn" data-person-img="${esc(imgUrl)}" data-person-name="${esc(m.name)}" data-person-role="${esc(m.designation)}" data-person-alt="${esc(m.alt)}" aria-label="Enlarge portrait of ${esc(m.name)}, ${esc(m.designation)}">
+              <span class="team-portrait-frame" data-mask-reveal style="--obj-pos: ${esc(m.objectPosition)}">
+                <img src="${esc(imgUrl)}" alt="${esc(m.alt)}" width="${esc(m.width)}" height="${esc(m.height)}" loading="lazy" decoding="async">
+              </span>
+            </button>
+            <div class="team-card-body">
+              <span class="team-role-tag">${esc(m.categoryLabel)}</span>
+              <h4>${esc(m.name)}</h4>
+              <p class="team-designation">${esc(m.designation)}</p>
+            </div>
+          </article>`;
+  };
+
+  const directorsHtml = directors.map(renderStandardCard).join('\n');
+  const facultyHtml = faculty.map(renderStandardCard).join('\n');
+  const managementHtml = managers
+    .map((m) => {
+      const imgUrl = encodeURI(`/assets/people/${m.primaryImage}`);
+      return `          <article class="management-card" data-reveal>
+            <button type="button" class="team-portrait-btn" data-person-img="${esc(imgUrl)}" data-person-name="${esc(m.name)}" data-person-role="${esc(m.designation)}" data-person-alt="${esc(m.alt)}" aria-label="Enlarge portrait of ${esc(m.name)}, ${esc(m.designation)}">
+              <span class="team-portrait-frame" data-mask-reveal style="--obj-pos: ${esc(m.objectPosition)}">
+                <img src="${esc(imgUrl)}" alt="${esc(m.alt)}" width="${esc(m.width)}" height="${esc(m.height)}" loading="lazy" decoding="async">
+              </span>
+            </button>
+            <div class="management-card-body">
+              <span class="team-role-tag">${esc(m.categoryLabel)}</span>
+              <h4>${esc(m.name)}</h4>
+              <p class="team-designation">${esc(m.designation)}</p>
+              <p class="mgmt-note">Part of the academy management team supporting day-to-day coordination and student enquiries.</p>
+            </div>
+          </article>`;
+    })
+    .join('\n');
 
   const pillars = academy.trainingPillars
     .map(
@@ -52,7 +129,7 @@ export function buildAboutPage({ academy, courses, gallery }) {
         <div class="callout-note">
           ${ICONS.info}
           <div>
-            <strong>Pending Client Confirmation:</strong> Leadership bio / Director’s Message, founding year, faculty roster, street addresses and verified past selections are intentionally omitted here until approved in writing by BM Officers Academy.
+            <strong>Pending Client Confirmation:</strong> Additional written biographies, founding year details, street addresses and verified past selections are intentionally omitted here until approved in writing by BM Officers Academy.
           </div>
         </div>
       </div>
@@ -66,6 +143,48 @@ export function buildAboutPage({ academy, courses, gallery }) {
         </div>
         <div class="steps-grid" data-reveal-group>
 ${pillars}
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete Leadership, Management & Faculty Showcase -->
+    <section class="about-team-section pad" id="our-team" aria-labelledby="about-team-heading" data-motion>
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">The Team</p>
+          <h2 id="about-team-heading">${esc(team?.sectionTitleAbout || 'Our Leadership & Faculty')}</h2>
+          <p>${esc(team?.sectionSubtitleAbout || '')}</p>
+        </div>
+
+        <div class="team-group-block">
+          <div class="team-group-head" data-reveal>
+            <h3>Senior Leadership</h3>
+            <p>Guiding the academy’s vision, academic standards, administration and stewardship.</p>
+          </div>
+          <div class="exec-grid" data-reveal-group>
+${execCardsHtml}
+          </div>
+          <div class="team-grid-3 mt-md" data-reveal-group>
+${directorsHtml}
+          </div>
+        </div>
+
+        <div class="team-group-block">
+          <div class="team-group-head" data-reveal>
+            <h3>Academy Management</h3>
+            <p>Supporting smooth day-to-day operations and family coordination.</p>
+          </div>
+${managementHtml}
+        </div>
+
+        <div class="team-group-block">
+          <div class="team-group-head" data-reveal>
+            <h3>Academic Faculty</h3>
+            <p>Educators focused on core mathematics, general studies and reasoning preparation.</p>
+          </div>
+          <div class="team-grid-3" data-reveal-group>
+${facultyHtml}
+          </div>
         </div>
       </div>
     </section>

@@ -182,10 +182,11 @@ for (const relPage of htmlPages) {
     }
   }
 
-  // Image/asset src & srcset existence in dist/
-  for (const m of html.matchAll(/(?:src|poster)="(\/assets\/[^"]+)"/g)) {
-    if (fs.existsSync(path.join(distDir, m[1].slice(1)))) pass();
-    else fail(`${label} Missing asset ${m[1]}`);
+  // Image/asset src & srcset existence in dist/ (decode %20 etc. for filenames with spaces)
+  for (const m of html.matchAll(/(?:src|poster|data-person-img)="(\/assets\/[^"]+)"/g)) {
+    const diskPath = path.join(distDir, decodeURIComponent(m[1]).slice(1));
+    if (fs.existsSync(diskPath)) pass();
+    else fail(`${label} Missing asset ${m[1]} (${diskPath})`);
   }
   for (const m of html.matchAll(/srcset="([^"]+)"/g)) {
     for (const part of m[1].split(',')) {
